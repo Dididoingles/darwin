@@ -1,0 +1,252 @@
+# CEFR: A2
+# TITLE_EN: The Man Who Saved the War
+# TITLE_PT: O Homem Que Salvou a Guerra
+# SUBJECT: WORLD HISTORY
+# SUBJECT_DETAIL: Alan Turing and the Price of Genius
+# READ_MINUTES: 5
+
+--- BODY ---
+
+Alan Turing was a quiet boy with a busy mind. At school, he did not always fit in. Other boys played sports, but Alan liked numbers and science. He asked strange questions and wrote long notes about his ideas. Some people thought he was odd. But Alan did not care. He loved problems the way other people love games. He wanted to know how things worked, and he never stopped asking why .
+
+When the war came in 1939 (nineteen thirty-nine), Alan went to work for the British government. His job was a secret. He had to break a German code machine called Enigma. This machine sent secret messages, and nobody could read them. Alan and his team worked in a small, hot room full of noise. They built a huge machine to test thousands of possible answers at once. It was very hard, but Alan did not give up. His work helped save many lives and may have ended the war sooner. But for many years, nobody knew what he did. His secret stayed a secret .
+
+Alan was a hero, but his country did not treat him like one. In 1952 (nineteen fifty-two), the police found out that Alan loved another man. At that time, this was against the law in Britain. Alan was not a criminal. He was not dangerous. He was simply a man who loved someone. But the law did not see this. The police took him to court, and he had to choose: go to prison, or take a special medicine. He chose the medicine, but it made him very sick. His body changed, and he felt lost and afraid .
+
+Then, in 1954 (nineteen fifty-four), Alan died at just forty-one years old. The world lost one of its greatest minds. Many people believe he did not want to live anymore. For years, his country did not say sorry. His story stayed quiet and sad. But people did not forget him. Scientists and historians kept asking questions. They said, "This man saved us. Why did we hurt him?" Slowly, the truth came out, and people began to see the pain behind the hero .
+
+In 2009 (two thousand nine), the British government finally said sorry to Alan Turing. It was too late for him, but not too late for the truth. In 2013 (twenty thirteen), he received a royal pardon. Today, his face is on the fifty-pound note in Britain. He is called a father of computer science. But his story is not only about machines and codes. It is about a man who loved, who thought, and who suffered because the world was not ready for him. His story asks us to be kind to people who are different. It asks us to be fair, even when the law is not. And it asks us to remember that the people who save us are still people, with hearts that can break.
+
+--- LEXICON ---
+a | /ə/ | determiner | Used before a noun to mean one. | um, uma
+about | /əˈbaʊt/ | preposition | On the subject of. | sobre
+afraid | /əˈfreɪd/ | adjective | Feeling fear. | com medo
+alan | /ˈæl.ən/ | proper noun | Alan Turing, the mathematician and code-breaker. | Alan
+all | /ɔːl/ | determiner | The whole number of. | todo, todos
+always | /ˈɔːl.weɪz/ | adverb | At all times. | sempre
+anymore | /ˌen.iˈmɔːr/ | adverb | Any longer. | mais (tempo)
+and | /ænd/ | conjunction | Used to connect words. | e
+answers | /ˈɑːn.sərz/ | noun | Replies to questions. | respostas
+another | /əˈnʌð.ər/ | determiner | One more; a different one. | outro
+any | /ˈen.i/ | determiner | Some; one or more. | qualquer
+asked | /ɑːskt/ | verb | Said something to get information. | perguntou
+asking | /ˈɑːs.kɪŋ/ | verb | Saying something to get information. | perguntando
+at | /æt/ | preposition | Used for a place or time. | em
+be | /biː/ | verb | To exist or have a quality. | ser, estar
+because | /bɪˈkɒz/ | conjunction | For the reason that. | porque
+began | /bɪˈɡæn/ | verb | Started. | começou
+behind | /bɪˈhaɪnd/ | preposition | At the back of. | atrás de
+believe | /bɪˈliːv/ | verb | To think something is true. | acreditar
+body | /ˈbɒd.i/ | noun | The physical part of a person. | corpo
+boy | /bɔɪ/ | noun | A young male person. | menino
+boys | /bɔɪz/ | noun | Young male persons. | meninos
+break | /breɪk/ | verb | To stop working; to separate into pieces. | quebrar
+britain | /ˈbrɪt.ən/ | proper noun | The country of the United Kingdom. | Grã-Bretanha
+british | /ˈbrɪt.ɪʃ/ | adjective | Belonging to Britain. | britânico
+built | /bɪlt/ | verb | Made something by putting parts together. | construiu
+busy | /ˈbɪz.i/ | adjective | Having a lot to do or think about. | ocupado
+but | /bʌt/ | conjunction | Used to show contrast. | mas
+by | /baɪ/ | preposition | Used to show who does something. | por
+called | /kɔːld/ | verb | Given a name. | chamado
+came | /keɪm/ | verb | Past tense of come. | veio
+can | /kæn/ | verb | To be able to. | poder
+care | /keər/ | verb | To feel interest or concern. | importar-se
+changed | /tʃeɪndʒd/ | verb | Became different. | mudou
+choose | /tʃuːz/ | verb | To decide between things. | escolher
+chose | /tʃəʊz/ | verb | Past tense of choose. | escolheu
+code | /kəʊd/ | noun | A secret way of writing messages. | código
+code-breaker | /ˈkəʊdˌbreɪ.kər/ | noun | A person who solves secret codes. | decifrador de códigos
+codes | /kəʊdz/ | noun | Secret ways of writing messages. | códigos
+computer | /kəmˈpjuː.tər/ | noun | A machine that stores and uses information. | computador
+country | /ˈkʌn.tri/ | noun | A nation with its own government. | país
+court | /kɔːrt/ | noun | A place where legal cases are decided. | tribunal
+criminal | /ˈkrɪm.ɪ.nəl/ | noun | A person who breaks the law. | criminoso
+dangerous | /ˈdeɪn.dʒər.əs/ | adjective | Likely to cause harm. | perigoso
+did | /dɪd/ | verb | Past tense of do. | fez
+died | /daɪd/ | verb | Stopped living. | morreu
+different | /ˈdɪf.ər.ənt/ | adjective | Not the same. | diferente
+did not | /dɪd nɒt/ | verb | Past negative of do. | não fez
+do | /duː/ | verb | To perform an action. | fazer
+does | /dʌz/ | verb | Used with he, she, or it. | faz
+end | /end/ | verb | To finish. | terminar
+ended | /ˈen.dɪd/ | verb | Finished. | terminou
+enigma | /ɪˈnɪɡ.mə/ | proper noun | The German code machine used in World War II. | Enigma
+even | /ˈiː.vən/ | adverb | Used to emphasize something surprising. | até, mesmo
+fair | /feər/ | adjective | Treating people equally and justly. | justo
+face | /feɪs/ | noun | The front part of the head. | rosto
+father | /ˈfɑː.ðər/ | noun | A male parent; also a founder. | pai
+felt | /felt/ | verb | Past tense of feel. | sentiu
+few | /fjuː/ | determiner | A small number of. | poucos
+fifty | /ˈfɪf.ti/ | determiner | The number 50. | cinquenta
+finally | /ˈfaɪ.nəl.i/ | adverb | After a long time. | finalmente
+find | /faɪnd/ | verb | To discover. | encontrar
+fit | /fɪt/ | verb | To belong or be accepted in a group. | encaixar
+for | /fɔːr/ | preposition | Showing purpose. | para
+forty | /ˈfɔː.ti/ | determiner | The number 40. | quarenta
+found | /faʊnd/ | verb | Past tense of find. | encontrou
+from | /frɒm/ | preposition | Showing the source. | de, a partir de
+full | /fʊl/ | adjective | Containing as much as possible. | cheio
+games | /ɡeɪmz/ | noun | Activities played for fun. | jogos
+gave | /ɡeɪv/ | verb | Past tense of give. | deu
+genius | /ˈdʒiː.ni.əs/ | noun | Very great intelligence or talent. | gênio
+german | /ˈdʒɜː.mən/ | adjective | Belonging to Germany. | alemão
+give | /ɡɪv/ | verb | To provide something. | dar
+go | /ɡəʊ/ | verb | To move or travel. | ir
+government | /ˈɡʌv.ən.mənt/ | noun | The group that rules a country. | governo
+greatest | /ˈɡreɪ.tɪst/ | adjective | Superlative of great; most excellent. | maior, o melhor
+had | /hæd/ | verb | Past tense of have. | tinha, teve
+hard | /hɑːrd/ | adjective | Difficult. | difícil
+has | /hæz/ | verb | Present tense of have. | tem
+have | /hæv/ | verb | To possess. | ter
+he | /hiː/ | pronoun | Used for a male person. | ele
+heart | /hɑːrt/ | noun | The organ that pumps blood; also the center of feelings. | coração
+hearts | /hɑːrts/ | noun | Organs that pump blood; centers of feeling. | corações
+helped | /helpt/ | verb | Made something easier. | ajudou
+hero | /ˈhɪə.rəʊ/ | noun | A very brave person. | herói
+him | /hɪm/ | pronoun | Used as an object for a male. | ele, o
+his | /hɪz/ | determiner | Belonging to a male. | seu, dele
+historians | /hɪˈstɔː.ri.ənz/ | noun | People who study the past. | historiadores
+hot | /hɒt/ | adjective | Having a high temperature. | quente
+how | /haʊ/ | adverb | In what way. | como
+huge | /hjuːdʒ/ | adjective | Very large. | enorme
+hurt | /hɜːrt/ | verb | To cause pain. | machucar
+i | /aɪ/ | pronoun | The speaker. | eu
+ideas | /aɪˈdɪəz/ | noun | Thoughts or suggestions. | ideias
+if | /ɪf/ | conjunction | Used to talk about a possibility. | se
+in | /ɪn/ | preposition | Inside. | em, dentro de
+injustice | /ɪnˈdʒʌs.tɪs/ | noun | Unfair treatment. | injustiça
+is | /ɪz/ | verb | Present tense of be. | é
+it | /ɪt/ | pronoun | Used for a thing. | ele, ela (coisas)
+job | /dʒɒb/ | noun | Work that someone does. | trabalho
+just | /dʒʌst/ | adverb | Only; simply. | apenas
+kept | /kept/ | verb | Past tense of keep. | manteve
+kind | /kaɪnd/ | adjective | Nice and caring. | gentil
+knew | /njuː/ | verb | Past tense of know. | sabia
+know | /nəʊ/ | verb | To have information. | saber
+law | /lɔː/ | noun | A rule made by government. | lei
+lives | /laɪvz/ | noun | The existence of people. | vidas
+liked | /laɪkt/ | verb | Enjoyed. | gostava
+live | /lɪv/ | verb | To be alive. | viver
+long | /lɒŋ/ | adjective | Measuring a great time. | longo
+lost | /lɒst/ | verb | Past tense of lose; no longer had. | perdeu
+love | /lʌv/ | verb | To have strong good feelings for. | amar
+loved | /lʌvd/ | verb | Had strong good feelings for. | amou
+made | /meɪd/ | verb | Past tense of make. | fez
+man | /mæn/ | noun | An adult male. | homem
+many | /ˈmen.i/ | determiner | A large number. | muitos
+mathematician | /ˌmæθ.əm.əˈtɪʃ.ən/ | noun | A person who studies numbers. | matemático
+may | /meɪ/ | verb | Used to show possibility. | pode
+medicine | /ˈmed.ɪ.sən/ | noun | Something you take to treat illness. | remédio, medicina
+messages | /ˈmes.ɪ.dʒɪz/ | noun | Written or spoken information sent to someone. | mensagens
+mind | /maɪnd/ | noun | The part of you that thinks. | mente
+minds | /maɪndz/ | noun | The parts of people that think. | mentes
+machine | /məˈʃiːn/ | noun | A device that does work. | máquina
+machines | /məˈʃiːnz/ | noun | Devices that do work. | máquinas
+many | /ˈmen.i/ | determiner | A large number. | muitos
+may | /meɪ/ | verb | Used to show possibility. | pode
+more | /mɔːr/ | adverb | To a greater degree. | mais
+never | /ˈnev.ər/ | adverb | At no time. | nunca
+noise | /nɔɪz/ | noun | Loud sound. | barulho
+nobody | /ˈnəʊ.bɒd.i/ | pronoun | No person. | ninguém
+not | /nɒt/ | adverb | Used to make a negative. | não
+note | /nəʊt/ | noun | A piece of paper money. | nota
+notes | /nəʊts/ | noun | Written records. | notas
+now | /naʊ/ | adverb | At the present time. | agora
+numbers | /ˈnʌm.bərz/ | noun | Symbols used for counting. | números
+odd | /ɒd/ | adjective | Strange or unusual. | estranho
+of | /ɒv/ | preposition | Belonging to. | de, do, da
+one | /wʌn/ | determiner | A single thing. | um, uma
+only | /ˈəʊn.li/ | adverb | Just. | apenas
+or | /ɔːr/ | conjunction | Used to show a choice. | ou
+other | /ˈʌð.ər/ | determiner | Different from the one mentioned. | outro
+out | /aʊt/ | adverb | Away from the inside. | fora
+pain | /peɪn/ | noun | A feeling of hurt. | dor
+pardon | /ˈpɑː.dən/ | noun | Official forgiveness for a crime. | perdão
+people | /ˈpiː.pəl/ | noun | Human beings. | pessoas
+played | /pleɪd/ | verb | Did an activity for fun. | jogou, brincou
+police | /pəˈliːs/ | noun | The people who enforce the law. | polícia
+possible | /ˈpɒs.ə.bəl/ | adjective | Able to happen. | possível
+pound | /paʊnd/ | noun | A unit of British money. | libra
+prison | /ˈprɪz.ən/ | noun | A place where criminals are kept. | prisão
+problems | /ˈprɒb.ləmz/ | noun | Difficult situations or questions. | problemas
+quiet | /ˈkwaɪ.ət/ | adjective | Making little or no noise. | quieto, silencioso
+questions | /ˈkwes.tʃənz/ | noun | Sentences that ask for information. | perguntas
+read | /riːd/ | verb | To look at words and understand them. | ler
+ready | /ˈred.i/ | adjective | Prepared. | pronto
+received | /rɪˈsiːvd/ | verb | Got something. | recebeu
+remember | /rɪˈmem.bər/ | verb | To keep something in your mind. | lembrar
+room | /ruːm/ | noun | A space inside a building. | sala, quarto
+royal | /ˈrɔɪ.əl/ | adjective | Belonging to a king or queen. | real
+said | /sed/ | verb | Past tense of say. | disse
+sad | /sæd/ | adjective | Feeling unhappy. | triste
+save | /seɪv/ | verb | To keep someone safe. | salvar
+saved | /seɪvd/ | verb | Kept someone safe. | salvou
+saw | /sɔː/ | verb | Past tense of see. | viu
+school | /skuːl/ | noun | A place where children learn. | escola
+science | /ˈsaɪ.əns/ | noun | The study of the natural world. | ciência
+scientists | /ˈsaɪ.ən.tɪsts/ | noun | People who study science. | cientistas
+secret | /ˈsiː.krɪt/ | noun | Something known by only a few. | segredo
+see | /siː/ | verb | To use your eyes. | ver
+sent | /sent/ | verb | Past tense of send. | enviou
+simply | /ˈsɪm.pli/ | adverb | Just; only. | simplesmente
+sick | /sɪk/ | adjective | Not well; ill. | doente
+said | /sed/ | verb | Past tense of say. | disse
+some | /sʌm/ | determiner | A number of. | alguns
+someone | /ˈsʌm.wʌn/ | pronoun | A person not specified. | alguém
+sooner | /ˈsuː.nər/ | adverb | Earlier. | mais cedo
+sorry | /ˈsɒr.i/ | adjective | Feeling sad about something you did. | desculpe, arrependido
+scientists | /ˈsaɪ.ən.tɪsts/ | noun | People who study science. | cientistas
+sports | /spɔːrts/ | noun | Physical games. | esportes
+started | /ˈstɑːr.tɪd/ | verb | Began. | começou
+stay | /steɪ/ | verb | To remain in a place. | ficar
+stayed | /steɪd/ | verb | Remained. | ficou
+still | /stɪl/ | adverb | Continuing up to now. | ainda
+stopped | /stɒpt/ | verb | Ceased. | parou
+story | /ˈstɔː.ri/ | noun | A description of events. | história
+strange | /streɪndʒ/ | adjective | Unusual. | estranho
+suffered | /ˈsʌf.ərd/ | verb | Experienced pain. | sofreu
+talk | /tɔːk/ | verb | To speak. | falar
+team | /tiːm/ | noun | A group working together. | equipe
+test | /test/ | verb | To check something. | testar
+that | /ðæt/ | pronoun | Used to point to something. | isso, aquele
+the | /ðə/ | determiner | Used before a specific noun. | o, a, os, as
+their | /ðeər/ | determiner | Belonging to them. | seu, sua (deles)
+them | /ðem/ | pronoun | Used as an object. | os, as, lhes
+then | /ðen/ | adverb | At that time. | então, depois
+there | /ðeər/ | adverb | In that place. | lá
+they | /ðeɪ/ | pronoun | Used for people. | eles, elas
+things | /θɪŋz/ | noun | Objects or matters. | coisas
+think | /θɪŋk/ | verb | To have ideas. | pensar
+this | /ðɪs/ | determiner | Used for a thing near you. | este, esta
+thought | /θɔːt/ | verb | Past tense of think. | pensou
+thousands | /ˈθaʊ.zəndz/ | noun | Very large numbers. | milhares
+told | /təʊld/ | verb | Past tense of tell. | contou, disse
+took | /tʊk/ | verb | Past tense of take. | levou, pegou
+too | /tuː/ | adverb | Also; more than needed. | também, demais
+treat | /triːt/ | verb | To behave toward someone. | tratar
+true | /truː/ | adjective | Correct; real. | verdadeiro
+truth | /truːθ/ | noun | The real facts. | verdade
+turing | /ˈtjʊə.rɪŋ/ | proper noun | Alan Turing, the mathematician and code-breaker. | Turing
+twenty | /ˈtwen.ti/ | determiner | The number 20. | vinte
+two | /tuː/ | determiner | The number 2. | dois
+until | /ənˈtɪl/ | preposition | Up to a certain time. | até
+us | /ʌs/ | pronoun | Used as an object. | nos
+very | /ˈver.i/ | adverb | To a high degree. | muito
+war | /wɔːr/ | noun | Fighting between countries. | guerra
+was | /wɒz/ | verb | Past tense of be. | era, foi, estava
+way | /weɪ/ | noun | A method or manner. | maneira
+we | /wiː/ | pronoun | The speaker and others. | nós
+went | /went/ | verb | Past tense of go. | foi
+were | /wɜːr/ | verb | Past tense of be. | eram, estavam
+what | /wɒt/ | pronoun | Used to ask about a thing. | o que
+when | /wen/ | conjunction | At the time that. | quando
+why | /waɪ/ | adverb | For what reason. | por que
+with | /wɪð/ | preposition | Accompanied by. | com
+without | /wɪˈðaʊt/ | preposition | Not having. | sem
+world | /wɜːrld/ | noun | The earth and all people. | mundo
+would | /wʊd/ | verb | Used for possibility or the past. | iria, seria
+year | /jɪər/ | noun | A period of 365 days. | ano
+years | /jɪərz/ | noun | Periods of 365 days. | anos
+you | /juː/ | pronoun | The person being spoken to. | você
+young | /jʌŋ/ | adjective | Having lived a short time. | jovem
+your | /jɔːr/ | determiner | Belonging to you. | seu, sua (de você)

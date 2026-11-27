@@ -1,0 +1,128 @@
+# CEFR: B1
+
+# TITLE_EN: A Speck in the Sunbeam
+
+# TITLE_PT: Um Ponto no Raio de Sol
+
+# SUBJECT: SCIENCE
+
+# SUBJECT_DETAIL: Reflections on a Distant World
+
+# READ_MINUTES: 3
+
+--- BODY ---
+In nineteen ninety, the Voyager one spacecraft turned its camera back toward home from billions of miles away. In that distant photograph, Earth appeared as a tiny speck of light suspended in a beam of sunlight.
+
+Astronomer Carl Sagan reflected on that image and delivered an inspiring speech about our place in the universe. He reminded listeners that every king, hero, scientist, and ordinary person who ever lived spent their brief life on that small world.
+
+All of human history, with its wars, triumphs, joys, and sorrows, unfolded on a fragile dot floating in vast darkness. Seen from afar, borders and divisions lose their power, showing how closely connected all people truly are.
+
+Sagan urged humanity to care for this shared home with kindness and wisdom. To him, the pale blue dot stood as a call to protect one another and cherish the only world we know.
+
+--- LEXICON ---
+and | /ænd/ | conjunction | Used to connect words, phrases, clauses, or sentences together. | e
+as | /æz/ | preposition | Used to describe the role, appearance, or function of someone or something. | como
+about | /əˈbaʊt/ | preposition | Concerning or on the subject of someone or something. | sobre, a respeito de
+afar | /əˈfɑːr/ | adverb | From or at a great distance. | de longe, à distância
+all | /ɔːl/ | determiner | Used to refer to the whole quantity or extent of something. | todo, toda, todos, todas
+another | /əˈnʌð.ər/ | pronoun | One more person or thing of the same kind; each other. | outro, outra, uns aos outros
+appeared | /əˈpɪərd/ | verb | Became visible or came into view. | pareceu, surgiu
+are | /ɑːr/ | verb | Present plural form of the verb to be. | são, estão
+astronomer | /əˈstrɒn.ə.mər/ | noun | A scientist who studies stars, planets, and space. | astrônomo, astrônoma
+away | /əˈweɪ/ | adverb | At a distance in space or time. | de distância, longe
+back | /bæk/ | adverb | Toward a previous position or place of origin. | de volta, para trás
+beam | /biːm/ | noun | A ray or shaft of light. | feixe, raio
+billions | /ˈbɪl.jənz/ | noun | Very large numbers equal to a thousand million each. | bilhões
+blue | /bluː/ | adjective | Having the color of the clear sky on a sunny day. | azul
+borders | /ˈbɔːr.dərz/ | noun | Lines that separate countries or regions. | fronteiras, divisas
+brief | /briːf/ | adjective | Lasting for only a short time. | breve, curto
+call | /kɔːl/ | noun | A strong invitation or appeal to take action. | chamado, convite
+camera | /ˈkæm.ər.ə/ | noun | A device used to take photographs or record images. | câmera
+care | /keər/ | verb | Feel concern or interest and look after something well. | cuidar, importar-se
+carl | /kɑːrl/ | proper noun | A masculine given name, here part of Carl Sagan's name. | Carl
+cherish | /ˈtʃer.ɪʃ/ | verb | Hold something dear and treat it with deep affection. | valorizar, prezar
+closely | /ˈkləʊs.li/ | adverb | In a close or intimate way; strongly. | intimamente, de perto
+connected | /kəˈnek.tɪd/ | adjective | Joined or linked together in relationship or feeling. | conectados, ligados
+darkness | /ˈdɑːk.nəs/ | noun | The absence of light; night or deep space. | escuridão, trevas
+delivered | /dɪˈlɪv.ərd/ | verb | Gave a formal speech or talk to an audience. | proferiu, fez
+distant | /ˈdɪs.tənt/ | adjective | Far away in space or time. | distante, remoto
+divisions | /dɪˈvɪʒ.ənz/ | noun | Disagreements or separations that divide people into groups. | divisões, separações
+dot | /dɒt/ | noun | A very small round mark or point. | ponto
+earth | /ɜːθ/ | proper noun | The planet on which we live. | Terra
+ever | /ˈev.ər/ | adverb | At any time in history or life. | já, alguma vez
+every | /ˈev.ri/ | determiner | Used to refer to all members of a group without exception. | cada, todo
+floating | /ˈfləʊ.tɪŋ/ | verb | Resting or moving gently in space or air without falling. | flutuando, boiando
+for | /fɔːr/ | preposition | Intended to help, benefit, or be given to someone or something. | por, para
+fragile | /ˈfrædʒ.aɪl/ | adjective | Easily broken, damaged, or harmed. | frágil
+from | /frɒm/ | preposition | Indicating the starting point of movement, distance, or origin. | de, a partir de
+hero | /ˈhɪə.rəʊ/ | noun | A person admired for courage or noble deeds. | herói
+him | /hɪm/ | pronoun | Used as the object of a verb or preposition to refer to a male person. | ele, o, lhe
+history | /ˈhɪs.tər.i/ | noun | The study and record of past events. | história
+home | /həʊm/ | noun | The place where one lives or feels one belongs. | lar, casa
+how | /haʊ/ | adverb | In what way or to what extent. | como, o quão
+human | /ˈhjuː.mən/ | adjective | Relating to or characteristic of people. | humano
+humanity | /hjuːˈmæn.ə.ti/ | noun | Human beings collectively; humankind. | humanidade
+image | /ˈɪm.ɪdʒ/ | noun | A picture or visual representation. | imagem
+in | /ɪn/ | preposition | Inside a space, time period, or condition. | em, no, na
+inspiring | /ɪnˈspaɪə.rɪŋ/ | adjective | Filling people with motivation, hope, or good feelings. | inspirador, inspiradora
+its | /ɪts/ | determiner | Belonging to or associated with a thing or place. | seu, sua, dele
+joys | /dʒɔɪz/ | noun | Feelings of great happiness and delight. | alegrias
+king | /kɪŋ/ | noun | A male ruler of a kingdom. | rei
+kindness | /ˈkaɪnd.nəs/ | noun | The quality of being friendly, generous, and considerate. | bondade, gentileza
+know | /nəʊ/ | verb | Have information or familiarity in one's mind. | conhecemos, sabemos
+life | /laɪf/ | noun | The period of existence of a living being. | vida
+light | /laɪt/ | noun | Brightness that makes things visible. | luz
+listeners | /ˈlɪs.ən.ərz/ | noun | People who pay attention and hear a speaker. | ouvintes
+lived | /lɪvd/ | verb | Had life or spent one's existence. | viveram
+lose | /luːz/ | verb | Stop having or being able to keep something. | perdem
+miles | /maɪlz/ | noun | Units of distance equal to about 1.6 kilometers each. | milhas
+ninety | /ˈnaɪn.ti/ | determiner | The number ninety (90). | noventa
+nineteen | /ˌnaɪnˈtiːn/ | determiner | The number nineteen (19). | dezenove
+of | /ɒv/ | preposition | Expressing belonging, connection, or composition. | de, do, da
+on | /ɒn/ | preposition | Supported by, touching, or concerning a surface or topic. | sobre, em, no, na
+one | /wʌn/ | determiner | A single unit or number; used in names like Voyager one. | um, uma
+only | /ˈəʊn.li/ | adjective | Single; with nothing else like it. | único, única
+ordinary | /ˈɔː.dən.ər.i/ | adjective | Normal, everyday, and not unusual. | comum, ordinário
+our | /aʊər/ | determiner | Belonging to or associated with us. | nosso, nossa
+pale | /peɪl/ | adjective | Light in color; faint or soft. | pálido, pálida
+people | /ˈpiː.pəl/ | noun | Human beings in general or considered together. | pessoas, gente
+person | /ˈpɜː.sən/ | noun | An individual human being. | pessoa
+photograph | /ˈfəʊ.tə.ɡrɑːf/ | noun | A picture made with a camera. | fotografia, foto
+place | /pleɪs/ | noun | A particular position, point, or area. | lugar, posição
+power | /ˈpaʊər/ | noun | The ability or strength to influence or control. | poder, força
+protect | /prəˈtekt/ | verb | Keep safe from harm or danger. | proteger
+reflected | /rɪˈflek.tɪd/ | verb | Thought carefully and deeply about something. | refletiu
+reminded | /rɪˈmaɪn.dɪd/ | verb | Made someone remember something important. | lembrou, recordou
+sagan | /ˈseɪ.ɡən/ | proper noun | Last name of astronomer Carl Sagan. | Sagan
+scientist | /ˈsaɪ.ən.tɪst/ | noun | A person who studies science and conducts research. | cientista
+seen | /siːn/ | verb | Past participle of see; viewed or observed. | visto, vista
+shared | /ʃeəd/ | adjective | Owned, used, or experienced together by people. | compartilhado, comum
+showing | /ˈʃəʊ.ɪŋ/ | verb | Making something clear or easy to understand. | mostrando, revelando
+small | /smɔːl/ | adjective | Little in size or amount. | pequeno, pequena
+sorrows | /ˈsɒr.əʊz/ | noun | Feelings of deep sadness or grief. | tristezas, pesares
+spacecraft | /ˈspeɪs.krɑːft/ | noun | A vehicle designed to travel in space. | espaçonave, sonda espacial
+speech | /spiːtʃ/ | noun | A formal talk given to a group of people. | discurso
+spent | /spent/ | verb | Used time or energy doing something. | passaram
+stood | /stʊd/ | verb | Served as or existed in a particular role or position. | ficou, representou
+sunlight | /ˈsʌn.laɪt/ | noun | The natural light that comes from the sun. | luz do sol
+speck | /spek/ | noun | A very small spot, mark, or piece of something. | pontinho, partícula, cisco
+suspended | /səˈspen.dɪd/ | verb | Hanging or held up in space without support from below. | suspenso, suspensa
+that | /ðæt/ | determiner | Used to point out a specific person or thing. | aquele, aquela, isso
+their | /ðeər/ | determiner | Belonging to or associated with people or things mentioned. | seu, sua, deles, delas
+this | /ðɪs/ | determiner | Used to refer to something present or close in thought. | este, esta, isto
+tiny | /ˈtaɪ.ni/ | adjective | Very small in size. | minúsculo, minúscula
+to | /tuː/ | preposition | Expressing direction, purpose, or an infinitive verb form. | para, a
+toward | /təˈwɔːrd/ | preposition | In the direction of someone or something. | em direção a
+triumphs | /ˈtraɪ.ʌmfs/ | noun | Great successes or victories. | triunfos, vitórias
+truly | /ˈtruː.li/ | adverb | In truth; genuinely and sincerely. | realmente, verdadeiramente
+turned | /tɜːnd/ | verb | Moved or rotated something in a new direction. | virou, voltou
+unfolded | /ʌnˈfəʊl.dɪd/ | verb | Developed or happened gradually over time. | desenrolou-se, aconteceu
+universe | /ˈjuː.nɪ.vɜːs/ | noun | All of space and everything that exists in it. | universo
+urged | /ɜːdʒd/ | verb | Strongly encouraged or asked someone to do something. | exortou, pediu com insistência
+vast | /vɑːst/ | adjective | Extremely large or wide in area or space. | vasto, imenso
+voyager | /ˈvɔɪ.ɪ.dʒər/ | proper noun | Name of NASA's deep-space exploration probes. | Voyager
+wars | /wɔːrz/ | noun | Periods of armed fighting between nations or groups. | guerras
+who | /huː/ | pronoun | Used to introduce information about a person. | que, quem
+wisdom | /ˈwɪz.dəm/ | noun | Good judgment and deep understanding based on experience. | sabedoria
+with | /wɪð/ | preposition | Accompanied by or using something. | com
+world | /wɜːld/ | noun | The earth and all life and places on it. | mundo

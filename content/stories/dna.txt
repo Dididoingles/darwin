@@ -1,0 +1,414 @@
+# CEFR: B2
+# TITLE_EN: The Woman Behind the Helix
+# TITLE_PT: A Mulher Por Trás da Hélice
+# SUBJECT: SCIENCE HISTORY
+# SUBJECT_DETAIL: The Uncredited Architect of Life
+# READ_MINUTES: 6
+
+--- BODY ---
+
+In the spring of 1952, a young chemist named Rosalind Franklin sat in a cramped laboratory at King's College London, staring at a photograph that would change history. The image, later known as Photograph 51, was a stunning pattern of dark spots arranged in a sharp, symmetrical X. To anyone else, it might have looked like a meaningless smudge. But to Franklin, it was a revelation. The pattern told her, with unmistakable clarity, that the molecule of life—DNA—was shaped like a spiral staircase. She had not stumbled upon this by accident. She had spent months refining her equipment, carefully controlling the humidity around her samples, and waiting for hours as invisible rays slowly burned their mark onto film .
+
+What makes this moment so painful is what came next. Franklin did not rush to announce her discovery. She was a meticulous scientist who wanted to be absolutely certain before publishing. She wrote extensive notes about an earlier, slightly flawed image—Photograph 49—where she had already calculated the dimensions of the helix, including the distance of each twist. When Photograph 51 emerged as a cleaner, more perfect version, she saw no need to repeat what she already knew . Her silence on that specific photograph would later be twisted into a cruel myth: the story that Rosalind Franklin did not understand what she was looking at. Nothing could be further from the truth.
+
+The truth, however, did not protect her. In January 1953, without Franklin's knowledge or permission, her colleague Maurice Wilkins showed Photograph 51 to a young American biologist named James Watson. Watson later wrote that when he saw the image, "my mouth fell open and my pulse began to race" . He and Francis Crick, working at Cambridge, used the data hidden in that photograph—along with Franklin's unpublished measurements that had been shared without her consent—to build their famous double helix model. Within weeks, they had solved the structure of DNA. Franklin was never told how directly her work had fueled their breakthrough. She learned about the model when she was preparing to leave King's College, exhausted and isolated .
+
+The cruelty of the story deepened with time. Rosalind Franklin died of ovarian cancer in 1958, at just thirty-seven years old. She never knew that her photograph had become the foundation of a Nobel Prize. In 1962, Watson, Crick, and Wilkins received the award. Franklin could not be included; the prize is never given posthumously, and only three people can share it. But the deeper injustice came in 1968, when Watson published his memoir, The Double Helix. In its pages, he portrayed Franklin as a difficult, stubborn woman who stood in the way of progress—a caricature that ignored her brilliance and her pain. It would take decades for historians to correct the record, to prove that she had understood the helix before anyone else .
+
+Today, Photograph 51 is finally celebrated as one of the most important images in the history of science. But the celebration feels bittersweet. Rosalind Franklin was not simply a woman who took a good picture. She was a scientist of extraordinary precision and integrity, a woman who worked in a hostile environment and demanded nothing but the truth from her data. She did not receive the credit she earned in her lifetime. She did not live to see her contribution acknowledged. But the spiral she revealed in that small, dark photograph is written into every living cell on Earth. Her story is not just about what was stolen from her. It is about what she gave to all of us, whether the world was ready to thank her or not.
+
+--- LEXICON ---
+a | /ə/ | determiner | Used before a noun to refer to a single person or thing. | um, uma
+absolutely | /ˈæb.sə.luːt.li/ | adverb | Completely; without any doubt. | absolutamente
+about | /əˈbaʊt/ | preposition | On the subject of. | sobre
+accident | /ˈæk.sɪ.dənt/ | noun | Something that happens by chance. | acidente
+acknowledged | /əkˈnɒl.ɪdʒd/ | verb | Recognized or admitted as true or valid. | reconhecido
+ahead | /əˈhed/ | adverb | In front; forward in time. | à frente
+all | /ɔːl/ | determiner | The whole number or amount. | todo, todos
+along | /əˈlɒŋ/ | preposition | Together with; in addition to. | junto com
+already | /ɔːlˈred.i/ | adverb | Before now; earlier than expected. | já
+also | /ˈɔːl.səʊ/ | adverb | In addition; too. | também
+although | /ɔːlˈðəʊ/ | conjunction | Despite the fact that. | embora
+american | /əˈmer.ɪ.kən/ | adjective | Belonging to or from the United States. | americano
+an | /æn/ | determiner | Used before a vowel sound to mean one. | um, uma
+and | /ænd/ | conjunction | Used to connect words or ideas. | e
+anyone | /ˈen.i.wʌn/ | pronoun | Any person. | qualquer pessoa
+award | /əˈwɔːrd/ | noun | A prize given for achievement. | prêmio
+be | /biː/ | verb | To exist or have a quality. | ser, estar
+because | /bɪˈkɒz/ | conjunction | For the reason that. | porque
+before | /bɪˈfɔːr/ | preposition | Earlier than. | antes de
+been | /biːn/ | verb | Past participle of be. | sido, estado
+being | /ˈbiː.ɪŋ/ | verb | Existing or happening. | sendo
+belief | /bɪˈliːf/ | noun | A feeling that something is true. | crença
+believe | /bɪˈliːv/ | verb | To think something is true. | acreditar
+belonging | /bɪˈlɒŋ.ɪŋ/ | verb | Being the property of. | pertencendo
+best | /best/ | adjective | Of the highest quality. | melhor
+between | /bɪˈtwiːn/ | preposition | In the space separating two things. | entre
+biologist | /baɪˈɒl.ə.dʒɪst/ | noun | A scientist who studies living things. | biólogo
+bittersweet | /ˌbɪt.əˈswiːt/ | adjective | Having both happy and sad qualities. | agridoce
+both | /bəʊθ/ | determiner | The two together. | ambos
+breakthrough | /ˈbreɪk.θruː/ | noun | An important discovery or development. | avanço, descoberta
+brilliance | /ˈbrɪl.jəns/ | noun | Great intelligence or talent. | brilhantismo
+build | /bɪld/ | verb | To make something by putting parts together. | construir
+burned | /bɜːrnd/ | verb | Destroyed or marked by fire or radiation. | queimou
+but | /bʌt/ | conjunction | Used to introduce a contrast. | mas
+by | /baɪ/ | preposition | Used to show who does something. | por
+cambridge | /ˈkeɪm.brɪdʒ/ | proper noun | A city in England famous for its university. | Cambridge
+came | /keɪm/ | verb | Past tense of come; arrived. | veio
+can | /kæn/ | verb | To be able to. | poder
+cancer | /ˈkæn.sər/ | noun | A serious disease where cells grow uncontrollably. | câncer
+caricature | /ˈkær.ɪ.kə.tʃʊər/ | noun | A description that exaggerates features in a silly way. | caricatura
+carefully | /ˈkeə.fəl.i/ | adverb | With attention and precision. | cuidadosamente
+celebrated | /ˈsel.ɪ.breɪ.tɪd/ | verb | Praised or honored publicly. | celebrado
+celebration | /ˌsel.ɪˈbreɪ.ʃən/ | noun | The act of honoring something with joy. | celebração
+cell | /sel/ | noun | The smallest unit of a living thing. | célula
+certain | /ˈsɜː.tən/ | adjective | Completely sure. | certo
+change | /tʃeɪndʒ/ | verb | To make something different. | mudar
+chemist | /ˈkem.ɪst/ | noun | A scientist who studies chemicals. | químico
+city | /ˈsɪt.i/ | noun | A large town. | cidade
+clarity | /ˈklær.ə.ti/ | noun | The quality of being clear and easy to understand. | clareza
+cleaned | /kliːnd/ | verb | Made free from dirt. | limpou
+clear | /klɪər/ | adjective | Easy to see or understand. | claro
+clearly | /ˈklɪə.li/ | adverb | In a way that is easy to see or understand. | claramente
+clearest | /ˈklɪə.rɪst/ | adjective | Superlative of clear; most easy to see. | mais claro
+colleague | /ˈkɒl.iːɡ/ | noun | A person you work with. | colega
+college | /ˈkɒl.ɪdʒ/ | noun | A place of higher education. | faculdade
+come | /kʌm/ | verb | To move toward a place. | vir
+completely | /kəmˈpliːt.li/ | adverb | In every way; totally. | completamente
+control | /kənˈtrəʊl/ | verb | To manage or direct something. | controlar
+controlling | /kənˈtrəʊ.lɪŋ/ | verb | Managing or directing. | controlando
+correct | /kəˈrekt/ | verb | To make something right. | corrigir
+could | /kʊd/ | verb | Was able to. | podia
+cramped | /kræmpt/ | adjective | Small and crowded. | apertado
+credit | /ˈkred.ɪt/ | noun | Recognition for an achievement. | crédito
+crick | /krɪk/ | proper noun | Francis Crick, co-discoverer of DNA's structure. | Crick
+cruelty | /ˈkruː.əl.ti/ | noun | The quality of being unkind and causing pain. | crueldade
+dark | /dɑːrk/ | adjective | Having little or no light. | escuro
+data | /ˈdeɪ.tə/ | noun | Information or facts collected for study. | dados
+daughter | /ˈdɔː.tər/ | noun | A female child. | filha
+day | /deɪ/ | noun | A period of twenty-four hours. | dia
+decades | /ˈdek.eɪdz/ | noun | Periods of ten years. | décadas
+deepened | /ˈdiː.pənd/ | verb | Became stronger or more intense. | aprofundou
+demanded | /dɪˈmɑːn.dɪd/ | verb | Asked for something firmly. | exigiu
+determined | /dɪˈtɜː.mɪnd/ | adjective | Having a strong wish to do something. | determinado
+did | /dɪd/ | verb | Past tense of do. | fez
+died | /daɪd/ | verb | Stopped living. | morreu
+dimensions | /daɪˈmen.ʃənz/ | noun | Measurements of size or shape. | dimensões
+directly | /dɪˈrekt.li/ | adverb | In a straight line or direct way. | diretamente
+discovery | /dɪˈskʌv.ər.i/ | noun | The act of finding something for the first time. | descoberta
+did not | /dɪd nɒt/ | verb | Past negative form of do. | não fez
+distance | /ˈdɪs.təns/ | noun | The amount of space between two points. | distância
+distorted | /dɪˈstɔː.tɪd/ | verb | Twisted out of true meaning. | distorcido
+dna | /ˌdiː.enˈeɪ/ | proper noun | Deoxyribonucleic acid, the molecule that carries genetic information. | DNA
+does | /dʌz/ | verb | Used with he, she, or it. | faz
+double | /ˈdʌb.əl/ | adjective | Having two parts. | duplo
+doubt | /daʊt/ | noun | A feeling of not being sure. | dúvida
+during | /ˈdjʊə.rɪŋ/ | preposition | Throughout a period of time. | durante
+each | /iːtʃ/ | determiner | Every one of two or more. | cada
+earned | /ɜːrnd/ | verb | Deserved or gained through effort. | conquistou, mereceu
+earth | /ɜːθ/ | proper noun | The planet we live on. | Terra
+ease | /iːz/ | noun | Freedom from difficulty. | facilidade
+eight | /eɪt/ | determiner | The number 8. | oito
+either | /ˈaɪ.ðər/ | adverb | Used to show a choice between two things. | também (em negativo)
+else | /els/ | adverb | Other; different. | mais, outro
+emerged | /ɪˈmɜːdʒd/ | verb | Came out or became visible. | emergiu, surgiu
+empty | /ˈemp.ti/ | adjective | Containing nothing. | vazio
+end | /end/ | noun | The final part. | fim
+england | /ˈɪŋ.ɡlənd/ | proper noun | A country in the United Kingdom. | Inglaterra
+environment | /ɪnˈvaɪ.rən.mənt/ | noun | The conditions in which someone works or lives. | ambiente
+equipment | /ɪˈkwɪp.mənt/ | noun | Tools or machines used for a purpose. | equipamento
+even | /ˈiː.vən/ | adverb | Used to emphasize something surprising. | até, mesmo
+every | /ˈev.ri/ | determiner | All the individual members. | cada, todo
+everyone | /ˈev.ri.wʌn/ | pronoun | All people. | todos
+everything | /ˈev.ri.θɪŋ/ | pronoun | All things. | tudo
+exactly | /ɪɡˈzækt.li/ | adverb | In a precise manner. | exatamente
+exhausted | /ɪɡˈzɔː.stɪd/ | adjective | Extremely tired. | exausto
+extraordinary | /ɪkˈstrɔː.dɪ.nər.i/ | adjective | Very unusual and impressive. | extraordinário
+fact | /fækt/ | noun | Something that is true. | fato
+fall | /fɔːl/ | verb | To drop down. | cair
+famous | /ˈfeɪ.məs/ | adjective | Known by many people. | famoso
+fear | /fɪər/ | noun | The feeling of being afraid. | medo
+fell | /fel/ | verb | Past tense of fall; dropped down. | caiu
+female | /ˈfiː.meɪl/ | adjective | Belonging to the sex that can have babies. | feminino
+few | /fjuː/ | determiner | A small number of. | poucos
+film | /fɪlm/ | noun | Material used for taking photographs. | filme
+finally | /ˈfaɪ.nəl.i/ | adverb | After a long time. | finalmente
+find | /faɪnd/ | verb | To discover or locate. | encontrar
+first | /fɜːst/ | adjective | Coming before all others. | primeiro
+flawed | /flɔːd/ | adjective | Having a fault or imperfection. | falho, defeituoso
+for | /fɔːr/ | preposition | Showing purpose or intended use. | para
+foundation | /faʊnˈdeɪ.ʃən/ | noun | The base or support for something. | fundação, base
+francis | /ˈfrɑːn.sɪs/ | proper noun | A male first name. | Francis
+franklin | /ˈfræŋ.klɪn/ | proper noun | Rosalind Franklin, the chemist who produced Photograph 51. | Franklin
+from | /frɒm/ | preposition | Showing the source or origin. | de, a partir de
+fueled | /ˈfjuː.əld/ | verb | Gave energy or support to something. | alimentou, impulsionou
+gave | /ɡeɪv/ | verb | Past tense of give; provided. | deu
+given | /ˈɡɪv.ən/ | verb | Past participle of give. | dado
+good | /ɡʊd/ | adjective | Of high quality. | bom
+had | /hæd/ | verb | Past tense of have. | tinha, teve
+has | /hæz/ | verb | Present tense of have. | tem
+have | /hæv/ | verb | To possess. | ter
+he | /hiː/ | pronoun | Used for a male person. | ele
+helix | /ˈhiː.lɪks/ | noun | A spiral shape. | hélice
+her | /hɜːr/ | determiner | Belonging to a female person. | seu, dela
+here | /hɪər/ | adverb | In this place. | aqui
+herself | /hɜːˈself/ | pronoun | Used when a female subject acts on herself. | a si mesma
+hidden | /ˈhɪd.ən/ | adjective | Not visible or known. | escondido
+high | /haɪ/ | adjective | Having a great height or level. | alto
+him | /hɪm/ | pronoun | Used as the object for a male person. | ele, o
+his | /hɪz/ | determiner | Belonging to a male person. | seu, dele
+historians | /hɪˈstɔː.ri.ənz/ | noun | People who study the past. | historiadores
+history | /ˈhɪs.tər.i/ | noun | The study of past events. | história
+honored | /ˈɒn.ərd/ | verb | Respected and praised. | homenageado
+hostile | /ˈhɒs.taɪl/ | adjective | Unfriendly and difficult. | hostil
+hours | /ˈaʊ.ərz/ | noun | Periods of sixty minutes. | horas
+how | /haʊ/ | adverb | In what way. | como
+however | /haʊˈev.ər/ | adverb | But; yet. | no entanto
+human | /ˈhjuː.mən/ | adjective | Belonging to people. | humano
+humidity | /hjuːˈmɪd.ə.ti/ | noun | The amount of water in the air. | umidade
+hundred | /ˈhʌn.drəd/ | determiner | The number 100. | cem
+idea | /aɪˈdɪə/ | noun | A thought or suggestion. | ideia
+if | /ɪf/ | conjunction | Used to talk about a possibility. | se
+ignored | /ɪɡˈnɔːrd/ | verb | Paid no attention to. | ignorou
+image | /ˈɪm.ɪdʒ/ | noun | A picture or photograph. | imagem
+important | /ɪmˈpɔː.tənt/ | adjective | Having great value or meaning. | importante
+in | /ɪn/ | preposition | Inside something. | em, dentro de
+included | /ɪnˈkluː.dɪd/ | verb | Made part of a group. | incluído
+including | /ɪnˈkluː.dɪŋ/ | preposition | Having as part of the group. | incluindo
+injustice | /ɪnˈdʒʌs.tɪs/ | noun | Unfair treatment. | injustiça
+integrity | /ɪnˈteɡ.rə.ti/ | noun | The quality of being honest and having strong principles. | integridade
+into | /ˈɪn.tuː/ | preposition | Moving toward the inside of. | para dentro de
+invisible | /ɪnˈvɪz.ə.bəl/ | adjective | Not able to be seen. | invisível
+is | /ɪz/ | verb | Present tense of be. | é
+isolated | /ˈaɪ.sə.leɪ.tɪd/ | adjective | Alone and separated from others. | isolado
+it | /ɪt/ | pronoun | Used for a thing. | ele, ela (coisas)
+its | /ɪts/ | determiner | Belonging to a thing. | seu, sua (coisas)
+james | /dʒeɪmz/ | proper noun | A male first name. | James
+january | /ˈdʒæn.ju.ər.i/ | proper noun | The first month of the year. | janeiro
+just | /dʒʌst/ | adverb | Only; simply. | apenas
+knew | /njuː/ | verb | Past tense of know. | sabia
+known | /nəʊn/ | adjective | Recognized or familiar. | conhecido
+laboratory | /ləˈbɒr.ə.tər.i/ | noun | A room used for scientific work. | laboratório
+later | /ˈleɪ.tər/ | adverb | After some time. | mais tarde
+learned | /lɜːrnd/ | verb | Gained knowledge. | aprendeu
+leave | /liːv/ | verb | To go away from a place. | sair, deixar
+learn | /lɜːrn/ | verb | To gain knowledge. | aprender
+life | /laɪf/ | noun | The state of being alive. | vida
+like | /laɪk/ | preposition | Similar to. | como
+lived | /lɪvd/ | verb | Was alive. | viveu
+living | /ˈlɪv.ɪŋ/ | adjective | Having life. | vivo
+london | /ˈlʌn.dən/ | proper noun | The capital of England. | Londres
+looked | /lʊkt/ | verb | Seemed or appeared. | parecia
+made | /meɪd/ | verb | Past tense of make; created. | fez
+makes | /meɪks/ | verb | Creates or causes. | faz
+mark | /mɑːrk/ | noun | A visible spot or sign. | marca
+meaningless | /ˈmiː.nɪŋ.ləs/ | adjective | Having no purpose or sense. | sem sentido
+measurements | /ˈmeʒ.ə.mənts/ | noun | Sizes or amounts found by measuring. | medidas
+memoir | /ˈmem.wɑːr/ | noun | A book written about one's own life. | memórias
+might | /maɪt/ | verb | Used to show possibility. | poderia
+molecule | /ˈmɒl.ɪ.kjuːl/ | noun | The smallest unit of a substance. | molécula
+months | /mʌnθs/ | noun | Periods of about thirty days. | meses
+more | /mɔːr/ | adverb | To a greater degree. | mais
+most | /məʊst/ | determiner | The majority of. | a maioria de
+mouth | /maʊθ/ | noun | The opening in the face. | boca
+my | /maɪ/ | determiner | Belonging to me. | meu, minha
+myth | /mɪθ/ | noun | A false story or belief. | mito
+name | /neɪm/ | noun | The word by which someone is known. | nome
+named | /neɪmd/ | verb | Given a name. | chamado
+need | /niːd/ | noun | A situation requiring something. | necessidade
+never | /ˈnev.ər/ | adverb | At no time. | nunca
+new | /njuː/ | adjective | Recently made or discovered. | novo
+no | /nəʊ/ | determiner | Not any. | nenhum
+nobel | /nəʊˈbel/ | proper noun | A prestigious international prize. | Nobel
+not | /nɒt/ | adverb | Used to make a negative. | não
+nothing | /ˈnʌθ.ɪŋ/ | pronoun | Not anything. | nada
+notes | /nəʊts/ | noun | Written records of information. | notas
+now | /naʊ/ | adverb | At the present time. | agora
+of | /ɒv/ | preposition | Belonging to or connected with. | de, do, da
+on | /ɒn/ | preposition | Touching or supported by. | em, sobre
+one | /wʌn/ | determiner | A single thing. | um, uma
+only | /ˈəʊn.li/ | adverb | Just; no more than. | apenas, só
+or | /ɔːr/ | conjunction | Used to show a choice. | ou
+other | /ˈʌð.ər/ | determiner | Different from the one mentioned. | outro
+out | /aʊt/ | adverb | Away from the inside. | fora
+ovarian | /əʊˈveə.ri.ən/ | adjective | Relating to the ovaries. | ovariano
+over | /ˈəʊ.vər/ | preposition | Above or across. | sobre
+pain | /peɪn/ | noun | A feeling of hurt or suffering. | dor
+painful | /ˈpeɪn.fəl/ | adjective | Causing hurt or sadness. | doloroso
+pages | /ˈpeɪ.dʒɪz/ | noun | Sheets of paper in a book. | páginas
+pain | /peɪn/ | noun | A feeling of hurt. | dor
+pattern | /ˈpæt.ərn/ | noun | A repeated design or arrangement. | padrão
+people | /ˈpiː.pəl/ | noun | Human beings. | pessoas
+perfect | /ˈpɜː.fekt/ | adjective | Having no faults. | perfeito
+permission | /pəˈmɪʃ.ən/ | noun | The act of allowing something. | permissão
+person | /ˈpɜː.sən/ | noun | A human being. | pessoa
+photograph | /ˈfəʊ.tə.ɡrɑːf/ | noun | A picture made with a camera. | fotografia
+pictured | /ˈpɪk.tʃərd/ | verb | Shown in a picture. | retratado
+place | /pleɪs/ | noun | A particular position or location. | lugar
+planet | /ˈplæn.ɪt/ | noun | A large round object in space that moves around a star. | planeta
+portrayed | /pɔːˈtreɪd/ | verb | Described or shown in a particular way. | retratado
+posthumously | /ˈpɒs.tjʊ.məs.li/ | adverb | After someone's death. | postumamente
+precision | /prɪˈsɪʒ.ən/ | noun | The quality of being exact. | precisão
+preparing | /prɪˈpeə.rɪŋ/ | verb | Getting ready. | preparando
+present | /ˈprez.ənt/ | adjective | Being in a place. | presente
+prize | /praɪz/ | noun | Something given to a winner. | prêmio
+progress | /ˈprəʊ.ɡres/ | noun | Movement forward or improvement. | progresso
+protect | /prəˈtekt/ | verb | To keep safe. | proteger
+prove | /pruːv/ | verb | To show that something is true. | provar
+published | /ˈpʌb.lɪʃt/ | verb | Made available to the public. | publicou
+pulse | /pʌls/ | noun | The beating of the heart. | pulso
+quality | /ˈkwɒl.ə.ti/ | noun | A characteristic or feature. | qualidade
+race | /reɪs/ | noun | A competition to be first. | corrida
+radiation | /ˌreɪ.diˈeɪ.ʃən/ | noun | Energy that travels in waves. | radiação
+rare | /reər/ | adjective | Not common. | raro
+rather | /ˈrɑː.ðər/ | adverb | More willingly; instead. | preferencialmente
+ready | /ˈred.i/ | adjective | Prepared. | pronto
+record | /ˈrek.ɔːrd/ | noun | A written account of facts. | registro
+refining | /rɪˈfaɪ.nɪŋ/ | verb | Making more pure or precise. | refinando
+refuted | /rɪˈfjuː.tɪd/ | verb | Proved to be false. | refutado
+relationship | /rɪˈleɪ.ʃən.ʃɪp/ | noun | The way two people connect. | relacionamento
+revelation | /ˌrev.əˈleɪ.ʃən/ | noun | A surprising fact made known. | revelação
+revealed | /rɪˈviːld/ | verb | Made known or visible. | revelou
+right | /raɪt/ | adjective | Correct. | certo
+role | /rəʊl/ | noun | The part someone plays. | papel
+room | /ruːm/ | noun | A space inside a building. | sala, quarto
+rosalind | /ˈrɒz.ə.lɪnd/ | proper noun | A female first name. | Rosalind
+round | /raʊnd/ | adjective | Shaped like a circle or ball. | redondo
+sad | /sæd/ | adjective | Feeling unhappy. | triste
+said | /sed/ | verb | Past tense of say. | disse
+same | /seɪm/ | adjective | Not different. | mesmo
+samples | /ˈsɑːm.pəlz/ | noun | Small amounts taken for testing. | amostras
+sat | /sæt/ | verb | Past tense of sit. | sentou
+saw | /sɔː/ | verb | Past tense of see. | viu
+scientist | /ˈsaɪ.ən.tɪst/ | noun | A person who studies science. | cientista
+scientists | /ˈsaɪ.ən.tɪsts/ | noun | People who study science. | cientistas
+seemed | /siːmd/ | verb | Appeared to be. | pareceu
+sense | /sens/ | noun | A meaning or purpose. | sentido
+separated | /ˈsep.ə.reɪ.tɪd/ | verb | Kept apart. | separado
+shared | /ʃeərd/ | verb | Given to others. | compartilhou
+sharp | /ʃɑːrp/ | adjective | Having a thin edge or point. | afiado, nítido
+she | /ʃiː/ | pronoun | Used for a female person. | ela
+showed | /ʃəʊd/ | verb | Made visible. | mostrou
+silence | /ˈsaɪ.ləns/ | noun | The absence of sound or speech. | silêncio
+simply | /ˈsɪm.pli/ | adverb | Just; only. | simplesmente
+since | /sɪns/ | preposition | From a time in the past. | desde
+sitting | /ˈsɪt.ɪŋ/ | verb | Being in a seated position. | sentado
+slightly | /ˈslaɪt.li/ | adverb | A little. | ligeiramente
+slowly | /ˈsləʊ.li/ | adverb | Not fast. | lentamente
+small | /smɔːl/ | adjective | Not large. | pequeno
+so | /səʊ/ | adverb | To such a degree. | tão
+solved | /sɒlvd/ | verb | Found the answer to. | resolveu
+someone | /ˈsʌm.wʌn/ | pronoun | An unspecified person. | alguém
+something | /ˈsʌm.θɪŋ/ | pronoun | An unspecified thing. | algo
+sometimes | /ˈsʌm.taɪmz/ | adverb | On some occasions. | às vezes
+soon | /suːn/ | adverb | In a short time. | logo
+sought | /sɔːt/ | verb | Past tense of seek; looked for. | buscou
+space | /speɪs/ | noun | An empty area. | espaço
+spent | /spent/ | verb | Used time. | passou (tempo)
+spiral | /ˈspaɪ.rəl/ | noun | A curved shape that winds around a center. | espiral
+spot | /spɒt/ | noun | A small mark or dot. | ponto, mancha
+spring | /sprɪŋ/ | noun | The season after winter. | primavera
+staircase | /ˈsteə.keɪs/ | noun | A set of steps. | escada
+staring | /ˈsteə.rɪŋ/ | verb | Looking at something for a long time. | olhando fixamente
+state | /steɪt/ | noun | A condition. | estado
+stolen | /ˈstəʊ.lən/ | verb | Past participle of steal; taken without permission. | roubado
+stood | /stʊd/ | verb | Past tense of stand. | ficou
+story | /ˈstɔː.ri/ | noun | A description of events. | história
+struck | /strʌk/ | verb | Past tense of strike; hit or affected. | atingiu
+structure | /ˈstrʌk.tʃər/ | noun | The way parts are arranged. | estrutura
+stubborn | /ˈstʌb.ərn/ | adjective | Refusing to change. | teimoso
+stumbled | /ˈstʌm.bəld/ | verb | Tripped or found by accident. | tropeçou
+substance | /ˈsʌb.stəns/ | noun | A material. | substância
+such | /sʌtʃ/ | determiner | Of the type mentioned. | tal
+suffering | /ˈsʌf.ər.ɪŋ/ | noun | Pain or distress. | sofrimento
+surprising | /səˈpraɪ.zɪŋ/ | adjective | Causing wonder. | surpreendente
+symmetrical | /sɪˈmet.rɪ.kəl/ | adjective | Having balanced parts. | simétrico
+taken | /ˈteɪ.kən/ | verb | Past participle of take. | tirado
+talent | /ˈtæl.ənt/ | noun | A natural ability. | talento
+tell | /tel/ | verb | To give information. | contar
+tenth | /tenθ/ | determiner | The number 10 in order. | décimo
+than | /ðæn/ | conjunction | Used to compare. | que
+that | /ðæt/ | pronoun | Used to point to something. | isso, aquele
+the | /ðə/ | determiner | Used before a specific noun. | o, a, os, as
+their | /ðeər/ | determiner | Belonging to them. | seu, sua (deles)
+them | /ðem/ | pronoun | Used as an object. | os, as, lhes
+themselves | /ðəmˈselvz/ | pronoun | Used when people act on their own group. | a si mesmos
+there | /ðeər/ | adverb | In that place. | lá
+these | /ðiːz/ | determiner | Plural of this. | estes, estas
+they | /ðeɪ/ | pronoun | Used for people or things. | eles, elas
+thing | /θɪŋ/ | noun | An object or item. | coisa
+think | /θɪŋk/ | verb | To have ideas. | pensar
+thirty | /ˈθɜː.ti/ | determiner | The number 30. | trinta
+this | /ðɪs/ | determiner | Used for a thing near you. | este, esta
+those | /ðəʊz/ | determiner | Plural of that. | aqueles, aquelas
+though | /ðəʊ/ | conjunction | Despite the fact that. | embora
+thought | /θɔːt/ | noun | An idea or opinion. | pensamento
+three | /θriː/ | determiner | The number 3. | três
+through | /θruː/ | preposition | From one side to the other. | através de
+time | /taɪm/ | noun | The ongoing sequence. | tempo
+to | /tuː/ | preposition | Showing direction or purpose. | para, a
+today | /təˈdeɪ/ | adverb | On this present day. | hoje
+told | /təʊld/ | verb | Past tense of tell. | contou, disse
+took | /tʊk/ | verb | Past tense of take. | levou, pegou
+totally | /ˈtəʊ.təl.i/ | adverb | Completely. | totalmente
+toward | /təˈwɔːrd/ | preposition | In the direction of. | em direção a
+trip | /trɪp/ | noun | A journey. | viagem
+tripped | /trɪpt/ | verb | Stumbled or caught the foot. | tropeçou
+true | /truː/ | adjective | Correct; real. | verdadeiro
+truth | /truːθ/ | noun | The real facts. | verdade
+twisted | /ˈtwɪs.tɪd/ | verb | Distorted or turned out of shape. | distorcido
+twist | /twɪst/ | noun | A turn or curve. | volta, curva
+two | /tuː/ | determiner | The number 2. | dois
+uncredited | /ʌnˈkred.ɪ.tɪd/ | adjective | Not given recognition. | não creditado
+under | /ˈʌn.dər/ | preposition | Below. | sob
+understand | /ˌʌn.dəˈstænd/ | verb | To know the meaning. | entender
+unfairly | /ʌnˈfeə.li/ | adverb | In an unjust way. | injustamente
+university | /ˌjuː.nɪˈvɜː.sə.ti/ | noun | A place of higher education. | universidade
+unknown | /ʌnˈnəʊn/ | adjective | Not known. | desconhecido
+unmistakable | /ˌʌn.mɪˈsteɪ.kə.bəl/ | adjective | Very clear; impossible to mistake. | inconfundível
+unpublished | /ʌnˈpʌb.lɪʃt/ | adjective | Not made available to the public. | não publicado
+until | /ənˈtɪl/ | preposition | Up to a certain time. | até
+us | /ʌs/ | pronoun | Used as an object. | nos
+used | /juːzd/ | verb | Past tense of use. | usou
+valid | /ˈvæl.ɪd/ | adjective | Based on truth or reason. | válido
+value | /ˈvæl.juː/ | noun | The importance or worth of something. | valor
+very | /ˈver.i/ | adverb | To a high degree. | muito
+visible | /ˈvɪz.ə.bəl/ | adjective | Able to be seen. | visível
+waited | /ˈweɪ.tɪd/ | verb | Stayed in a place until something happened. | esperou
+wanted | /ˈwɒn.tɪd/ | verb | Wished for. | queria
+was | /wɒz/ | verb | Past tense of be. | era, foi, estava
+watson | /ˈwɒt.sən/ | proper noun | James Watson, co-discoverer of DNA's structure. | Watson
+way | /weɪ/ | noun | A method or manner. | maneira
+we | /wiː/ | pronoun | The speaker and others. | nós
+went | /went/ | verb | Past tense of go. | foi
+were | /wɜːr/ | verb | Past tense of be. | eram, estavam
+what | /wɒt/ | pronoun | Used to ask about a thing. | o que
+when | /wen/ | conjunction | At the time that. | quando
+where | /weər/ | adverb | In or to what place. | onde
+whether | /ˈweð.ər/ | conjunction | Used to talk about a choice between possibilities. | se
+which | /wɪtʃ/ | pronoun | Used to refer to a thing previously mentioned. | que, qual
+who | /huː/ | pronoun | Used to ask about a person. | quem
+whole | /həʊl/ | adjective | Complete; entire. | inteiro
+whose | /huːz/ | pronoun | Belonging to which person. | cujo, cuja
+why | /waɪ/ | adverb | For what reason. | por que
+wilkins | /ˈwɪl.kɪnz/ | proper noun | Maurice Wilkins, Franklin's colleague at King's College. | Wilkins
+will | /wɪl/ | verb | Used for the future. | vai, irá
+wished | /wɪʃt/ | verb | Wanted something to happen. | desejou
+with | /wɪð/ | preposition | Accompanied by or using. | com
+within | /wɪˈðɪn/ | preposition | Inside. | dentro de
+without | /wɪˈðaʊt/ | preposition | Not having. | sem
+woman | /ˈwʊm.ən/ | noun | An adult female. | mulher
+wonder | /ˈwʌn.dər/ | noun | A feeling of surprise and admiration. | maravilha
+wonderful | /ˈwʌn.dər.fəl/ | adjective | Very good. | maravilhoso
+word | /wɜːrd/ | noun | A unit of language. | palavra
+work | /wɜːrk/ | noun | Effort done to achieve something. | trabalho
+worked | /wɜːrkt/ | verb | Did effort to achieve something. | trabalhou
+world | /wɜːrld/ | noun | The earth and all people. | mundo
+worse | /wɜːrs/ | adjective | Of poorer quality. | pior
+would | /wʊd/ | verb | Used for possibility or the past. | iria, seria
+wrote | /rəʊt/ | verb | Past tense of write. | escreveu
+year | /jɪər/ | noun | A period of 365 days. | ano
+years | /jɪərz/ | noun | Periods of 365 days. | anos
+yet | /jet/ | adverb | Up to now. | ainda
+young | /jʌŋ/ | adjective | Having lived a short time. | jovem
+your | /jɔːr/ | determiner | Belonging to you. | seu, sua (de você)
