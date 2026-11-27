@@ -1,0 +1,109 @@
+<script>
+    if (!localStorage.getItem('darwin_seen_splash')) {
+      localStorage.setItem('darwin_seen_splash', '1');
+      location.replace('start/');
+    }
+  </script>
+  
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Darwin - Escolha sua leitura</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50,400..700;1,9..144,50,400..500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Darwin styles -->
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/selection.css" />
+</head>
+<body>
+
+  <div class="app-shell">
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <span class="header-brand-dot"></span>
+          <span class="header-brand-label">DARWIN &amp; all</span>
+        </div>
+        <div class="header-meta">
+          Inglês com história &bull; <span id="storyCount">0</span> histórias
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== SCROLLABLE CARDS AREA ===================== -->
+    <main class="cards-scroll-area" data-scroll>
+      <!-- Intro -->
+      <div class="page-intro">
+        <p class="intro-kicker">Biblioteca de leitura</p>
+        <h1 class="intro-title">Escolha uma história para começar</h1>
+        <p class="intro-desc">
+          Clique em uma história para abrir o leitor interativo. Toque em qualquer palavra para ouvir a pronúncia, ver o significado e a tradução.
+        </p>
+      </div>
+
+      <!-- Search + level filter bar -->
+      <div class="filter-bar">
+        <div class="search-field" id="searchField">
+          <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Buscar por nível (ex: B1)"
+            aria-label="Buscar histórias por nível"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button type="button" id="searchClearBtn" class="search-clear" aria-label="Limpar busca">
+            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+
+        <span class="filter-result-count" id="filterResultCount" aria-live="polite"></span>
+      </div>
+
+      <!-- Empty state -->
+      <div class="empty-state" id="emptyState">
+        <svg class="empty-state-icon" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+        </svg>
+        <p class="empty-state-title">Nenhuma história encontrada</p>
+        <p class="empty-state-text">Tente outro nível ou limpe a busca.</p>
+      </div>
+
+      <!-- Cards grid -->
+      <div class="cards-grid-wrapper">
+        <div class="cards-grid" id="cardsGrid"></div>
+      </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Desenvolvido pela professora &bull; @dicarvalho.prof</span>
+        <span class="footer-mark">Darwin</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Darwin boot -->
+  <script type="module">
+    import { initCatalog } from './js/catalog.js';
+    // Override the default reader URL to point to the new folder
+    initCatalog({ readerUrl: '../reader/' });
+  </script>
+</body>
+</html>
