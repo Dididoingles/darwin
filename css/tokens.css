@@ -1,0 +1,41 @@
+/* ==========================================================================
+   DARWIN — DESIGN TOKENS
+   Single source of truth for colors, type, spacing, and motion.
+   ========================================================================== */
+
+   :root {
+    /* ---- Palette ---- */
+    --parchment: #F3E8D2;
+    --wheat: #E8D9BC;
+    --umber: #2C2219;
+    --driftwood: #756554;
+    --terracotta: #9E5A3C;
+    --sand: #D6C4A3;
+  
+    --sand-light: rgba(214, 196, 163, 0.35);
+    --sand-border: rgba(214, 196, 163, 0.7);
+    --terracotta-soft: rgba(158, 90, 60, 0.12);
+  
+    /* ---- Type ---- */
+    --font-sans: 'Poppins', sans-serif;
+    --font-serif: 'Fraunces', serif;
+  
+    /* ---- Layout ---- */
+    --max-reading: 62rem;   /* reader page */
+    --max-library: 72rem;   /* selection page */
+  
+    /* ---- Motion ---- */
+    --transition-fast: 160ms ease;
+    --transition-smooth: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  
+    /* ---- CEFR level colors ----
+       Each level has its own hue so learners can recognize it at a glance.
+       The palette stays inside the earthy family to match the parchment theme.
+    */
+    --cefr-a1: #7A8B4E;   /* moss / olive — beginner */
+    --cefr-a2: #6F8A6A;   /* sage */
+    --cefr-b1: #B07A3E;   /* ochre */
+    --cefr-b2: #9E5A3C;   /* terracotta (matches accent) */
+    --cefr-c1: #8A4A45;   /* brick */
+    --cefr-c2: #6B3A3A;   /* deep mahogany — advanced */
+  }
