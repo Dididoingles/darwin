@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Darwin - Leitura</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50,400..700;1,9..144,50,400..500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Darwin styles -->
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
+</head>
+<body>
+
+  <div class="app-shell">
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-brand">
+            <a class="reader-back" href="../index.html" aria-label="Voltar à biblioteca">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </a>
+          <span class="header-brand-dot"></span>
+          <span class="header-brand-label">DARWIN &amp; all</span>
+        </div>
+        <div class="header-progress-label">
+          <span id="readProgressText">0%</span>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div id="readProgressBar" class="progress-fill"></div>
+      </div>
+    </header>
+
+    <!-- ===================== SCROLLABLE READING AREA ===================== -->
+    <main id="readerScrollArea" class="reader-scroll-area" data-scroll>
+      <div class="reader-content">
+        <!-- Chapter header: meta line is filled by JS -->
+        <div class="chapter-header">
+          <div class="chapter-meta" aria-label="Informações do texto"></div>
+          <h1 class="chapter-title"></h1>
+          <p class="chapter-hint">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
+            </svg>
+            Clique em qualquer palavra para ouvir a pronúncia, ler o significado ou traduzir.
+          </p>
+        </div>
+
+        <!-- Passage is filled by JS -->
+        <article id="readingPassage" class="reading-passage"></article>
+      </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Desenvolvido pela professora &bull; @dicarvalho.prof</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ============================================================
+       WORD POPOVER (structure only — behavior lives in js/popover.js)
+       ============================================================ -->
+  <div
+    id="wordPopover"
+    role="dialog"
+    aria-label="Opções da palavra selecionada"
+    class="word-popover is-hidden"
+  >
+    <div id="popoverArrow" class="popover-arrow"></div>
+
+    <div class="popover-header">
+      <div class="popover-word-group">
+        <span id="popoverWordTitle" class="popover-word-title">word</span>
+        <span id="popoverPhonetic" class="popover-phonetic"></span>
+      </div>
+      <button id="closePopoverBtn" type="button" aria-label="Fechar" class="popover-close-btn">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="popover-actions">
+      <button id="btnPronounce" type="button" class="popover-action-btn">
+        <span class="btn-inner">
+          <span class="btn-icon-wrapper">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />
+            </svg>
+          </span>
+          <span>Ouvir pronúncia</span>
+        </span>
+        <span id="speakingIndicator" class="speaking-indicator" aria-hidden="true">
+          <span class="speaking-bar"></span>
+          <span class="speaking-bar"></span>
+          <span class="speaking-bar"></span>
+        </span>
+      </button>
+
+      <button id="btnMeaning" type="button" class="popover-action-btn">
+        <span class="btn-inner">
+          <span class="btn-icon-wrapper">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </span>
+          <span>Significado (em Inglês)</span>
+        </span>
+        <svg id="chevronMeaning" class="btn-chevron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+
+      <button id="btnTranslate" type="button" class="popover-action-btn">
+        <span class="btn-inner">
+          <span class="btn-icon-wrapper">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+            </svg>
+          </span>
+          <span>Tradução</span>
+        </span>
+        <svg id="chevronTranslate" class="btn-chevron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="popoverResultPanel" class="popover-result-panel">
+      <div id="resultLabel" class="result-label"></div>
+      <div id="resultBody" class="result-body"></div>
+    </div>
+  </div>
+
+  <!-- Darwin boot -->
+  <script type="module">
+    import { initReader } from '../js/reader.js';
+    initReader();
+  </script>
+</body>
+</html>
