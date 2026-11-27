@@ -1,0 +1,178 @@
+================================================================================
+DARWIN — PROJECT ARCHITECTURE & AI AGENT MAINTENANCE GUIDE
+================================================================================
+
+## 1. PROJECT OVERVIEW
+Darwin is a static, frontend-only web application designed to help Brazilian 
+students learn English through reading. It features a library of texts and an 
+interactive reader that allows students to click on words to hear pronunciation, 
+read English definitions, or view Portuguese translations.
+
+The architecture is built for scale without a backend. Texts are stored as 
+plain text files (`.txt`), indexed by a JSON file, and rendered dynamically.
+
+## 2. TECH STACK & CONSTRAINTS
+- **HTML5 / CSS3 / Vanilla JavaScript (ES6+)**
+- **NO Frameworks:** No React, Vue, Tailwind, Bootstrap, or jQuery.
+- **NO Backend:** Everything runs in the browser.
+- **NO Build Step:** Code runs exactly as written. No Webpack, Vite, or NPM.
+- **Hosting:** Designed for GitHub Pages, Netlify, or any static file server.
+- **Fonts:** Google Fonts (Fraunces for serif/reading, Poppins for UI/sans).
+
+## 3. FILE STRUCTURE
+The project follows a modular, separation-of-concerns architecture.
+
+/darwin (Root)
+│
+├── index.html              # Page 1: The Library (Selection UI)
+├── /reader
+    ├── index.html             # Page 2: The Reader (Interactive UI)
+├── .nojekyll               # Empty file for GitHub Pages (prevents Jekyll parsing)
+│
+├── /css
+│   ├── tokens.css          # Design variables (colors, fonts, transitions)
+│   ├── base.css            # CSS Reset, shared scrollbars, CEFR badge colors
+│   ├── selection.css       # Styles specific to index.html (cards, filters)
+│   └── reader.css          # Styles specific to reader.html (popover, passage)
+│
+├── /js
+│   ├── utils.js            # Shared helpers (escapeHtml, normalizeText, CEFR labels)
+│   ├── speech.js           # Web Speech API wrapper & voice heuristic
+│   ├── popover.js          # Popover class (positioning, drawer, UI logic)
+│   ├── catalog.js          # Fetches catalog.json, renders cards, handles filters
+│   └── reader.js           # Fetches .txt, parses it, tokenizes words, wires popover
+│
+└── /content
+    ├── catalog.json        # The database (array of story metadata)
+    └── /stories
+        ├── iara.txt        # Individual story files (headers + body + lexicon)
+        └── [other].txt
+
+## 4. DATA STRUCTURES & FORMATS
+
+### 4.1 The Catalog (`content/catalog.json`)
+An array of objects. This is the single source of truth for the library page.
+Schema:
+{
+  "id": "iara",                        // Unique string. Used in URL (?id=iara).
+  "level": "B1",                       // CEFR code (A1, A2, B1, B2, C1, C2).
+  "subject": "BRAZILIAN FOLKLORE",     // String. Rendered in card tag.
+  "title_en": "Iara, the Siren...",    // English title.
+  "title_pt": "Iara, a Sereia...",     // Portuguese title.
+  "summary": "A fearless warrior...",  // 1 sentence description.
+  "read_minutes": 5,                   // Integer.
+  "file": "stories/iara.txt",          // Path relative to /content/ folder.
+  "cover": "https://images.unsplash..." // Image URL.
+}
+
+### 4.2 The Story Format (`content/stories/*.txt`)
+A loose, human-readable format parsed by `reader.js`. It must contain headers, 
+a body section, and a lexicon section. Missing lexicon entries are tolerated.
+
+Format:
+# CEFR: B1
+# TITLE_EN: Iara, the Siren of the Amazon Rivers
+# TITLE_PT: Iara, a Sereia dos Rios Amazônicos
+# SUBJECT: Brazilian Folklore
+# READ_MINUTES: 5
+
+--- BODY ---
+Paragraph 1 goes here.
+Paragraphs are separated by blank lines.
+
+Paragraph 2 goes here.
+
+--- LEXICON ---
+word | /phonetic/ | part_of_speech | English definition | Portuguese translation
+before | /bɪˈfɔːr/ | conjunction | During the period... | antes que
+she | /ʃiː/ | pronoun | Used to refer to... | ela
+
+## 5. MODULE DEPENDENCY GRAPH
+The JavaScript files use ES Modules (`import`/`export`). 
+Dependencies flow strictly in one direction to avoid circular imports:
+
+`index.html` 
+  └── loads `js/catalog.js` 
+        └── imports `js/utils.js`
+
+`reader.html`
+  └── loads `js/reader.js`
+        ├── imports `js/popover.js`
+        │     ├── imports `js/speech.js`
+        │     └── imports `js/utils.js`
+        └── imports `js/utils.js`
+
+## 6. KEY MECHANICS & LOGIC
+
+### 6.1 The Tokenizer (`reader.js` -> `renderPassage`)
+The reader takes plain text paragraphs and splits them using a Regex that 
+separates punctuation from the core word:
+`/^([^\w’'-]*)([\w’'-]+)([^\w’'-]*)$/`
+This allows words like "Iara," or "grief-stricken" to be wrapped in 
+`<span class="word-token">` without including the punctuation in the clickable area.
+
+### 6.2 The Popover Class (`popover.js`)
+Instead of global functions, the popover is a Class. 
+`reader.js` instantiates it once: `const popover = new Popover(...)`
+When a word is clicked, `reader.js` calls `popover.open(element, word, entry)`.
+The Popover handles:
+- Getting the word's `getBoundingClientRect()` to position itself above/below.
+- Showing the phonetic spelling.
+- Wiring the three buttons (Pronounce, Meaning, Translate).
+
+### 6.3 Speech Synthesis (`speech.js`)
+- Uses `window.speechSynthesis`.
+- Defaults to a rate of `0.75` for comprehensibility.
+- Uses a heuristic (`pickVoice`) that scores available system voices based on 
+  the word's language (detects if the text looks English or Portuguese) and 
+  prefers names containing "neural", "natural", "google", "microsoft", etc.
+
+### 6.4 CEFR Labels (`utils.js`)
+Data stores standard CEFR codes (`A1`–`C2`). 
+`utils.js` maps them to Portuguese UI labels:
+A1 = Iniciante, A2 = Básico, B1 = Intermediário, B2 = Intermediário Alto, 
+C1 = Avançado, C2 = Proficiente.
+
+## 7. HOW TO ADD A NEW STORY (For AI or Human)
+To add a new story, do NOT write new JavaScript. Do these 3 steps:
+1. Create a `.txt` file in `/content/stories/` following the format in section 4.2.
+2. Add a new object to the array in `/content/catalog.json` with a unique `id` 
+   and the correct `file` path.
+3. Done. The UI will automatically render a new card, and `reader.html?id=new_id` 
+   will work immediately.
+
+## 8. CSS ARCHITECTURE
+- `tokens.css`: Contains all CSS variables. To implement a Dark Mode in the 
+  future, add a `[data-theme="dark"]` block here and override these variables.
+- `base.css`: Contains the viewport locking (`height: 100dvh`), scrollbar styles 
+  (via `[data-scroll]`), and the `.cefr-badge` color codes.
+- `selection.css` & `reader.css`: Component-specific layout. Do not put shared 
+  variables or resets here.
+
+## 9. KNOWN LIMITATIONS & FUTURE ENHANCEMENTS
+If an AI is asked to expand this project, here are the logical next steps:
+- **Audio Player UI:** Currently, clicking "Pronounce" just speaks at 0.75x. 
+  To add speed controls, add a slider to the popover HTML, and pass the value 
+  to `speech.speak(word, { rate: value })`.
+- **Phrase Selection:** Currently, only single words are clickable. To allow 
+  phrase selection, add a `mouseup` listener to the reading passage, check 
+  `window.getSelection()`, and pass the selected string to `popover.open()`.
+- **Progress Persistence:** Use `localStorage` in `reader.js` to save the 
+  `scrollTop` of `#readerScrollArea` and restore it on page load.
+- **Subject Filtering:** Add a dropdown to `index.html` and filter by the 
+  `subject` field in `catalog.json` inside `catalog.js`.
+
+## 10. DEVELOPMENT RULES FOR AI AGENTS
+1. **NEVER introduce a framework** (Tailwind, React, etc.). Keep it pure CSS/JS.
+2. **NEVER use inline styles** in the HTML. Use the provided CSS classes.
+3. **KEEP relative paths.** Do not use leading slashes (`/css/style.css`) as it 
+   breaks GitHub Pages subfolder deployments.
+4. **ES MODULES:** If adding new JS files, remember to use `import`/`export` and 
+   load them in HTML with `<script type="module">`.
+5. **NO PILLS:** The UI design intentionally avoids heavy containers, pills, 
+   and rounded boxes for metadata. Use typographic hierarchy, thin rules, and 
+   the defined CEFR colors.
+
+================================================================================
+End of Guide. Code carefully.
+================================================================================
