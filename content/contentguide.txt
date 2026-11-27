@@ -1,0 +1,147 @@
+AI Agent Guide: How to Write a Darwin Story (.txt)
+INSTRUCTION FOR THE AI:
+You are generating a story file for a language-learning app called Darwin. The app parses plain .txt files. You must output only the raw text, exactly following the format below. Do not wrap the output in markdown code blocks (unless specifically requested), and do not add any introductory or concluding remarks.
+
+1. The Metadata Headers
+Every file must start with these exact headers. Do not translate the keys. Do not use bold formatting.
+
+text
+# CEFR: [A1, A2, B1, B2, C1, or C2]
+# TITLE_EN: [Title in English]
+# TITLE_PT: [Title in Portuguese]
+# SUBJECT: [Category, e.g., WORLD HISTORY, BRAZILIAN FOLKLORE, SCIENCE]
+# SUBJECT_DETAIL: [A short, poetic subtitle in English, e.g., The Fall of Rome]
+# READ_MINUTES: [Estimated integer, e.g., 5]
+2. The Body Section
+Immediately after the headers, write the exact separator:
+--- BODY ---
+
+Write 4 to 6 paragraphs.
+
+Separate each paragraph with a single blank line.
+
+CRITICAL RULE: Do not use any markdown formatting in the body (no **bold**, no *italics*, no # headings). The app parses raw text and applies its own typography.
+
+The English should match the requested CEFR level.
+
+Use standard punctuation (periods, commas, quotes, em-dashes).
+
+Ensure the story flows naturally and is engaging for language learners.
+
+3. The Lexicon Section
+Immediately after the last paragraph, write the exact separator:
+--- LEXICON ---
+
+You must provide an entry for EVERY UNIQUE WORD in the body. If a word is capitalized at the start of a sentence, list it in lowercase in the lexicon.
+
+Order: The lexicon must be sorted alphabetically by the English word.
+
+Format: Each line must contain exactly 5 parts, separated by the pipe symbol | with one space before and after the pipe.
+word | /phonetic/ | part_of_speech | English definition | Portuguese translation
+
+Lexicon Formatting Rules:
+word: lowercase. If it's an apostrophe word (e.g., father’s, don’t), use the curly apostrophe ’ not the straight one '. If it's hyphenated (e.g., grief-stricken), keep the hyphen.
+
+When you have to write a year, add the spelling beside it (eg: 1921 (nineteen twenty-one)). 
+
+/phonetic/: IPA (International Phonetic Alphabet) enclosed in forward slashes. Example: /ˈwɔː.tər/.
+
+part_of_speech: noun, verb, adjective, adverb, preposition, conjunction, pronoun, determiner, proper noun, etc.
+
+English definition: A clear, simple explanation in English. Match the complexity to the CEFR level of the text.
+
+Portuguese translation: The best contextual translation for how the word is used in the text. If there are multiple common translations, separate them with a comma.
+
+ EXAMPLE OUTPUT (Reference)
+text
+# CEFR: B1
+# TITLE_EN: Iara, the Siren of the Amazon Rivers
+# TITLE_PT: Iara, a Sereia dos Rios Amazônicos
+# SUBJECT: BRAZILIAN FOLKLORE
+# SUBJECT_DETAIL: Mother of the Waters
+# READ_MINUTES: 5
+
+--- BODY ---
+Before she became the immortal guardian of the rivers, Iara was a fearless warrior whose courage echoed through every village along the Amazon basin. Skilled with bow and spear, she protected her people during fierce battles, earning admiration across the forest while awakening quiet envy among her own brothers.
+
+Consumed by jealousy, her brothers plotted under the cover of a moonless night to silence her renown forever. Yet Iara possessed keen instincts sharpened by the wilderness; when shadows crept toward her hammock, she defended herself swiftly and vanished into the tangled dark before dawn broke over the canopy.
+
+--- LEXICON ---
+a | /ə/ | determiner | Used when referring to someone or something for the first time. | um, uma
+across | /əˈkrɒs/ | preposition | From one side to the other of an area or region. | por toda, através de
+admiration | /ˌæd.məˈreɪ.ʃən/ | noun | Respect and warm approval for someone's qualities or deeds. | admiração
+along | /əˈlɒŋ/ | preposition | Extending in a line beside the length of a river or path. | ao longo de
+amazon | /ˈæm.ə.zɒn/ | proper noun | The vast South American river and tropical rainforest basin. | Amazonas, Amazônia
+among | /əˈmʌŋ/ | preposition | Surrounded by or in the company of. | entre
+and | /ænd/ | conjunction | Used to connect words, clauses, or sentences together. | e
+awakening | /əˈweɪ.kən.ɪŋ/ | verb | Rousing a feeling or emotion from dormancy. | despertando
+basin | /ˈbeɪ.sən/ | noun | A natural depression or region drained by a major river and its tributaries. | bacia hidrográfica, vale
+battles | /ˈbæt.əlz/ | noun | Sustained fights between armed forces or rival warriors. | batalhas
+became | /bɪˈkeɪm/ | verb | Began to be; grew or turned into a new state or identity. | tornou-se, virou
+before | /bɪˈfɔːr/ | conjunction | During the period of time preceding a particular event or time. | antes que, antes de
+bow | /bəʊ/ | noun | A curved weapon used for shooting arrows, propelled by a taut string. | arco
+broke | /brəʊk/ | verb | Emerges suddenly, as daylight appearing at the start of morning. | rompeu, raiou
+brothers | /ˈbrʌð.ərz/ | noun | Male siblings sharing the same parents. | irmãos
+by | /baɪ/ | preposition | Identifying the agent or cause performing an action. | por, pela
+canopy | /ˈkæn.ə.pi/ | noun | The uppermost layer of branches and leaves in a forest. | copa das árvores, dossel
+consumed | /kənˈsjuːmd/ | verb | Completely filled or overwhelmed by a strong emotion. | consumidos, tomados
+courage | /ˈkʌr.ɪdʒ/ | noun | The ability to confront fear, pain, or danger with bravery. | coragem, bravura
+cover | /ˈkʌv.ər/ | noun | Concealment or protection provided by darkness or shelter. | manto, proteção
+crept | /krept/ | verb | Moved slowly and carefully in order to avoid being heard or noticed. | rastejaram, aproximaram-se furtivamente
+dark | /dɑːrk/ | noun | The absence of light; shadow or night. | escuridão, trevas
+dawn | /dɔːn/ | noun | The first appearance of light in the sky before sunrise. | amanhecer, aurora
+defended | /dɪˈfen.dɪd/ | verb | Resisted an attack made on oneself; protected. | defendeu
+during | /ˈdjʊə.rɪŋ/ | preposition | Throughout the course or duration of a period or event. | durante
+earning | /ˈɜː.nɪŋ/ | verb | Gaining deservedly in return for one's behavior or achievements. | conquistando, ganhando
+echoed | /ˈek.əʊd/ | verb | Resounded or repeated across a wide space or through stories. | ecoou, ressoou
+envy | /ˈen.vi/ | noun | A feeling of discontented or resentful longing aroused by someone else's qualities. | inveja
+every | /ˈev.ri/ | determiner | Used to refer to all individual members of a group without exception. | cada, toda
+fearless | /ˈfɪər.ləs/ | adjective | Lacking fear; bold, brave, and resolute in the face of danger. | destemida, corajosa
+fierce | /fɪərs/ | adjective | Having or displaying an intense, ferocious, or powerful force. | ferozes, intensas
+forest | /ˈfɒr.ɪst/ | noun | A large area covered chiefly with trees and dense undergrowth. | floresta, mata
+forever | /fəˈrev.ər/ | adverb | For all future time; endlessly. | para sempre
+guardian | /ˈɡɑːr.di.ən/ | noun | A defender, protector, or keeper of a sacred place or realm. | guardiã, protetora
+hammock | /ˈhæm.ək/ | noun | A suspended bed made of woven cord or canvas hung between two supports. | rede de dormir
+her | /hɜːr/ | determiner | Belonging to or associated with a female person previously mentioned. | sua, dela, a
+herself | /hɜːˈself/ | pronoun | Used as the object of a verb when the female subject acts on herself. | a si mesma
+iara | /iˈɑː.rə/ | proper noun | In Brazilian folklore, the enchanting Mother of the Waters of the Amazon rivers. | Iara (Mãe-d'Água)
+immortal | /ɪˈmɔːr.təl/ | adjective | Living forever; never dying or decaying. | imortal, eterna
+instincts | /ˈɪn.stɪŋkts/ | noun | Innate, intuitive impulses or acute natural awareness. | instintos
+into | /ˈɪn.tuː/ | preposition | Expressing movement toward the inside of a space. | na, para dentro da
+jealousy | /ˈdʒel.ə.si/ | noun | The state or feeling of being envious of another's success. | ciúme, inveja
+keen | /kiːn/ | adjective | Highly developed, sharp, and perceptive. | aguçados, perspicazes
+moonless | /ˈmuːn.ləs/ | adjective | Dark because the moon is not visible in the sky. | sem lua
+night | /naɪt/ | noun | The period of ambient darkness between sunset and sunrise. | noite
+of | /ɒv/ | preposition | Expressing the relationship between a part and a whole. | de, do, da, dos
+own | /əʊn/ | adjective | Belonging to oneself or itself; personal. | próprios
+people | /ˈpiː.pəl/ | noun | The members of a particular community, tribe, or nation. | povo, gente
+plotted | /ˈplɒt.ɪd/ | verb | Secretly made plans to carry out a harmful or treacherous act. | conspiraram, tramaram
+possessed | /pəˈzest/ | verb | Had as a quality, ability, or attribute. | possuía, tinha
+protected | /prəˈtek.tɪd/ | verb | Kept safe from harm, danger, or injury. | protegia, protegeu
+quiet | /ˈkwaɪ.ət/ | adjective | Carried out discreetly, secretly, or with little noise. | silenciosa, velada
+renown | /rɪˈnaʊn/ | noun | The condition of being known or talked about by many people; fame. | renome, fama
+rivers | /ˈrɪv.ərz/ | noun | Large natural streams of water flowing in channels toward the sea or another river. | rios
+shadows | /ˈʃæd.əʊz/ | noun | Dark shapes or figures moving dimly in low light. | sombras, vultos
+sharpened | /ˈʃɑːr.pənd/ | verb | Made more acute, sensitive, or effective. | afiados, aguçados
+she | /ʃiː/ | pronoun | Used to refer to a woman, girl, or female figure previously mentioned. | ela
+silence | /ˈsaɪ.ləns/ | verb | Suppress or bring an end to someone's voice or reputation. | silenciar, calar
+skilled | /skɪld/ | adjective | Having or showing the knowledge, ability, or training to perform a task well. | habilidosa, destra
+spear | /spɪər/ | noun | A weapon with a long wooden shaft and a pointed tip. | lança
+swiftly | /ˈswɪft.li/ | adverb | At high speed; quickly and promptly. | rapidamente, agilmente
+tangled | /ˈtæŋ.ɡəld/ | adjective | Twisted together into a dense, intricate mass of branches and vines. | emaranhada, fechada
+the | /ðə/ | determiner | Denoting one or more people or things already mentioned or assumed to be known. | o, a, os, as
+through | /θruː/ | preposition | Moving in one side and out of the other side of an area or region. | através de, por
+to | /tuː/ | preposition | Expressing purpose, intention, or direction. | para, a
+toward | /təˈwɔːrd/ | preposition | In the direction of someone or something. | em direção a
+vanished | /ˈvæn.ɪʃt/ | verb | Disappeared suddenly and completely. | desapareceu, sumiu
+village | /ˈvɪl.ɪdʒ/ | noun | A small community or group of dwellings in a rural or forest area. | aldeia, vila
+warrior | /ˈwɒr.i.ər/ | noun | A brave or experienced soldier or fighter. | guerreira
+was | /wɒz/ | verb | Past tense singular of 'be', indicating state or identity. | era, foi
+when | /wen/ | conjunction | At or during the time that something happens. | quando
+while | /waɪl/ | conjunction | At the same time as; whereas. | enquanto
+whose | /huːz/ | pronoun | Belonging to or associated with which person. | cuja, cujo
+wilderness | /ˈwɪl.dər.nəs/ | noun | An uncultivated, uninhabited, and wild natural region. | selva, natureza selvagem
+with | /wɪð/ | preposition | Accompanied by or using a particular tool or weapon. | com
+yet | /jet/ | conjunction | But at the same time; nevertheless. | contudo, porém
+
+## do not use emojis
