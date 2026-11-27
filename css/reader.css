@@ -1,0 +1,569 @@
+/* ==========================================================================
+   DARWIN — READER PAGE
+   Styles specific to reader.html (the reading experience).
+   Depends on tokens.css and base.css.
+   ========================================================================== */
+
+/* ==========================================================================
+   APP SHELL
+   ========================================================================== */
+   .app-shell {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+  }
+  
+  /* ==========================================================================
+     HEADER
+     ========================================================================== */
+  .site-header {
+    z-index: 20;
+    background-color: rgba(243, 232, 210, 0.95);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border-bottom: 1px solid var(--sand-border);
+  }
+  
+  .header-inner {
+    max-width: var(--max-reading);
+    margin: 0 auto;
+    padding: 0.875rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  /* ==========================================================================
+   READER BACK LINK
+   Sits inside .header-brand, before the brand dot.
+   Icon-only to preserve horizontal space; meaning comes from aria-label.
+   ========================================================================== */
+.reader-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    margin-right: -0.25rem;      /* pull the brand dot closer */
+    border-radius: 0.5rem;
+    color: var(--driftwood);
+    text-decoration: none;
+    transition:
+      color var(--transition-fast),
+      background-color var(--transition-fast);
+    flex-shrink: 0;
+  }
+  
+  .reader-back:hover {
+    color: var(--terracotta);
+    background-color: rgba(214, 196, 163, 0.35);   /* = --sand-light */
+  }
+  
+  .reader-back:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 2px;
+  }
+  
+  .reader-back svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .header-inner { padding: 0.875rem 2rem; }
+  }
+  
+  .header-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-width: 0;
+  }
+  
+  .header-brand-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--terracotta);
+    flex-shrink: 0;
+  }
+  
+  .header-brand-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--driftwood);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .header-progress-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--driftwood);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  
+  .header-progress-label span {
+    color: var(--terracotta);
+    font-weight: 600;
+  }
+  
+  .progress-track {
+    width: 100%;
+    height: 2px;
+    background-color: var(--wheat);
+  }
+  
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background-color: var(--terracotta);
+    border-radius: 0 9999px 9999px 0;
+    transition: width 150ms ease-out;
+  }
+  
+  /* ==========================================================================
+     READER CONTENT
+     ========================================================================== */
+  .reader-content {
+    max-width: var(--max-reading);
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+  }
+  
+  @media (min-width: 640px) {
+    .reader-content { padding: 3rem 2rem; }
+  }
+  
+  /* ==========================================================================
+     CHAPTER HEADER
+     ========================================================================== */
+  .chapter-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(214, 196, 163, 0.7);
+  }
+  
+  @media (min-width: 640px) {
+    .chapter-header { margin-bottom: 2.5rem; }
+  }
+  
+  /* ---- Meta line (replaces the old .chapter-kicker) ----
+     Format: SUBJECT · B1 · Intermediário │ 5 min de leitura
+     Uses .cefr-badge from base.css for the code.
+  */
+  .chapter-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--terracotta);
+    margin-bottom: 0.65rem;
+  }
+  
+  .chapter-meta__subject {
+    color: var(--terracotta);
+  }
+  
+  .chapter-meta__dot {
+    color: var(--sand);
+    font-weight: 400;
+  }
+  
+  /* The CEFR badge keeps its color; override only the size/weight
+     so it fits the uppercase tracking rhythm of the meta line. */
+  .chapter-meta .cefr-badge {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    font-weight: 600;
+  }
+  
+  .chapter-meta__level-label {
+    color: var(--driftwood);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: none;
+    font-size: 0.72rem;
+  }
+  
+  .chapter-meta__rule {
+    width: 1px;
+    height: 0.7rem;
+    background-color: var(--sand);
+    margin-inline: 0.1rem;
+    flex-shrink: 0;
+  }
+  
+  .chapter-meta__read-time {
+    color: var(--driftwood);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: none;
+    font-size: 0.72rem;
+  }
+  
+  .chapter-title {
+    font-family: var(--font-serif);
+    font-size: 1.875rem;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    color: var(--umber);
+    font-variation-settings: 'SOFT' 65;
+  }
+  
+  @media (min-width: 640px) {
+    .chapter-title { font-size: 2.25rem; }
+  }
+  
+  .chapter-hint {
+    margin-top: 0.75rem;
+    font-size: 0.75rem;
+    color: var(--driftwood);
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+  }
+  
+  .chapter-hint svg {
+    width: 0.875rem;
+    height: 0.875rem;
+    color: var(--terracotta);
+    flex-shrink: 0;
+  }
+  
+  /* ==========================================================================
+     READING PASSAGE
+     ========================================================================== */
+  .reading-passage {
+    font-family: var(--font-serif);
+    font-size: 1.12rem;
+    line-height: 1.9;
+    color: var(--umber);
+    font-variation-settings: 'SOFT' 35;
+  }
+  
+  @media (min-width: 640px) {
+    .reading-passage { font-size: 1.24rem; }
+  }
+  
+  .reading-passage p { margin-bottom: 1.5rem; }
+  .reading-passage p:last-child { margin-bottom: 0; }
+  
+  /* ==========================================================================
+     INTERACTIVE WORD TOKENS
+     ========================================================================== */
+  .word-token {
+    display: inline;
+    border-radius: 0.35rem;
+    padding: 0.05em 0.14em;
+    margin: 0 -0.06em;
+    cursor: pointer;
+    transition:
+      background-color var(--transition-fast),
+      color var(--transition-fast),
+      box-shadow var(--transition-fast);
+  }
+  
+  .word-token:hover {
+    background-color: var(--wheat);
+    box-shadow: 0 1px 0 0 var(--sand);
+  }
+  
+  .word-token.is-active {
+    background-color: rgba(158, 90, 60, 0.18);
+    color: var(--umber);
+    box-shadow: 0 2px 0 0 var(--terracotta);
+  }
+  
+  /* ==========================================================================
+     FOOTER
+     ========================================================================== */
+  .site-footer {
+    z-index: 20;
+    background-color: var(--parchment);
+    border-top: 1px solid var(--sand-border);
+  }
+  
+  .footer-inner {
+    max-width: var(--max-reading);
+    margin: 0 auto;
+    padding: 0.625rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--driftwood);
+  }
+  
+  @media (min-width: 640px) {
+    .footer-inner { padding: 0.625rem 2rem; font-size: 0.75rem; }
+  }
+  
+  /* ==========================================================================
+     WORD POPOVER
+     ========================================================================== */
+  .word-popover {
+    position: fixed;
+    z-index: 50;
+    width: 290px;
+    border-radius: 1rem;
+    background-color: var(--wheat);
+    border: 1px solid var(--sand);
+    box-shadow: 0 14px 34px -8px rgba(44, 34, 25, 0.22);
+    padding: 0.75rem;
+    color: var(--umber);
+    transition:
+      opacity var(--transition-smooth),
+      transform var(--transition-smooth);
+    transform-origin: top center;
+  }
+  
+  @media (min-width: 640px) {
+    .word-popover { width: 310px; }
+  }
+  
+  .word-popover.is-hidden {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+    pointer-events: none;
+  }
+  
+  .word-popover.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+  
+  .popover-arrow {
+    position: absolute;
+    top: -7px;
+    left: 1.5rem;
+    width: 0.875rem;
+    height: 0.875rem;
+    transform: rotate(45deg);
+    background-color: var(--wheat);
+    border-left: 1px solid var(--sand);
+    border-top: 1px solid var(--sand);
+  }
+  
+  .popover-arrow.arrow-bottom {
+    top: auto;
+    bottom: -7px;
+    border-left: none;
+    border-top: none;
+    border-right: 1px solid var(--sand);
+    border-bottom: 1px solid var(--sand);
+  }
+  
+  /* ---- Popover header ---- */
+  .popover-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 0.625rem;
+    margin-bottom: 0.625rem;
+    border-bottom: 1px solid rgba(214, 196, 163, 0.9);
+    padding-inline: 0.25rem;
+  }
+  
+  .popover-word-group {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+  
+  .popover-word-title {
+    font-family: var(--font-serif);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--umber);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-variation-settings: 'SOFT' 60;
+  }
+  
+  .popover-phonetic {
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--driftwood);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .popover-close-btn {
+    padding: 0.25rem;
+    border-radius: 0.5rem;
+    color: var(--driftwood);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition:
+      color var(--transition-fast),
+      background-color var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  
+  .popover-close-btn:hover {
+    color: var(--umber);
+    background-color: rgba(243, 232, 210, 0.7);
+  }
+  
+  .popover-close-btn svg { width: 1rem; height: 1rem; }
+  
+  /* ---- Action buttons ---- */
+  .popover-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+  }
+  
+  .popover-action-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.625rem;
+    padding: 0.625rem 0.75rem;
+    border-radius: 0.75rem;
+    background-color: rgba(243, 232, 210, 0.85);
+    border: 1px solid rgba(214, 196, 163, 0.8);
+    text-align: left;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--umber);
+    cursor: pointer;
+    transition:
+      background-color var(--transition-fast),
+      border-color var(--transition-fast);
+  }
+  
+  .popover-action-btn:hover {
+    background-color: var(--parchment);
+    border-color: rgba(158, 90, 60, 0.5);
+  }
+  
+  .popover-action-btn:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 2px;
+  }
+  
+  .btn-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+  }
+  
+  .btn-icon-wrapper {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.5rem;
+    background-color: var(--wheat);
+    border: 1px solid var(--sand);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--terracotta);
+    transition:
+      background-color var(--transition-fast),
+      color var(--transition-fast);
+    flex-shrink: 0;
+  }
+  
+  .popover-action-btn:hover .btn-icon-wrapper {
+    background-color: var(--terracotta);
+    color: var(--parchment);
+  }
+  
+  .btn-icon-wrapper svg { width: 0.875rem; height: 0.875rem; }
+  
+  .btn-chevron {
+    width: 0.875rem;
+    height: 0.875rem;
+    color: var(--driftwood);
+    transition: transform 200ms ease;
+    flex-shrink: 0;
+  }
+  
+  .btn-chevron.rotate-180 { transform: rotate(180deg); }
+  
+  /* ---- Speaking indicator ---- */
+  .speaking-indicator {
+    display: none;
+    align-items: flex-end;
+    gap: 2px;
+    height: 0.75rem;
+    padding-right: 0.25rem;
+  }
+  
+  .speaking-indicator.is-visible { display: flex; }
+  
+  .speaking-bar {
+    width: 2px;
+    height: 100%;
+    background-color: var(--terracotta);
+    border-radius: 9999px;
+    animation: soundWave 0.65s ease-in-out infinite;
+  }
+  
+  .speaking-bar:nth-child(2) { animation-delay: 0.15s; }
+  .speaking-bar:nth-child(3) { animation-delay: 0.3s; }
+  
+  @keyframes soundWave {
+    0%, 100% { transform: scaleY(0.5); }
+    50%      { transform: scaleY(1.15); }
+  }
+  
+  /* ---- Result drawer ---- */
+  .popover-result-panel {
+    display: none;
+    margin-top: 0.625rem;
+    padding-top: 0.625rem;
+    border-top: 1px solid rgba(214, 196, 163, 0.9);
+    padding-inline: 0.375rem;
+    font-size: 0.75rem;
+    line-height: 1.625;
+    color: var(--umber);
+  }
+  
+  .popover-result-panel.is-open { display: block; }
+  
+  .result-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--terracotta);
+    margin-bottom: 0.25rem;
+  }
+  
+  .result-body { color: rgba(44, 34, 25, 0.95); }
+  .result-body p { margin: 0; }
+  .result-body .result-missing { color: var(--driftwood); }
+  
+  .result-body .result-translation {
+    font-family: var(--font-serif);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--umber);
+    font-variation-settings: 'SOFT' 50;
+  }

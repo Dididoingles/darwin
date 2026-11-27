@@ -1,0 +1,102 @@
+/* ==========================================================================
+   DARWIN — BASE
+   Reset, viewport lock, shared scrollbar, selection, motion guard.
+   Loaded on both pages. No page-specific rules here.
+   ========================================================================== */
+
+/* ---- Reset ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---- Viewport lock (prevents outer document scrolling) ---- */
+html,
+body {
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--parchment);
+  color: var(--umber);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---- Text selection ---- */
+::selection {
+  background-color: rgba(158, 90, 60, 0.22);
+  color: var(--umber);
+}
+
+/* ---- Shared scrollable region ----
+   Any element with [data-scroll] gets the same sepia scrollbar.
+   Page-specific classes still control padding/layout of the element itself.
+*/
+[data-scroll] {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sand) var(--parchment);
+}
+
+[data-scroll]::-webkit-scrollbar {
+  width: 7px;
+}
+
+[data-scroll]::-webkit-scrollbar-track {
+  background: var(--parchment);
+  border-radius: 9999px;
+  margin-block: 8px;
+}
+
+[data-scroll]::-webkit-scrollbar-thumb {
+  background-color: var(--sand);
+  border-radius: 9999px;
+  border: 1.5px solid var(--parchment);
+  transition: background-color 180ms ease;
+}
+
+[data-scroll]::-webkit-scrollbar-thumb:hover {
+  background-color: var(--terracotta);
+}
+
+/* ==========================================================================
+   CEFR BADGE — bare typographic label, no pill, no box.
+   Usage: <span class="cefr-badge" data-level="b1">B1</span>
+   ========================================================================== */
+.cefr-badge {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--driftwood);           /* fallback if data-level is missing */
+  white-space: nowrap;
+}
+
+.cefr-badge[data-level="a1"] { color: var(--cefr-a1); }
+.cefr-badge[data-level="a2"] { color: var(--cefr-a2); }
+.cefr-badge[data-level="b1"] { color: var(--cefr-b1); }
+.cefr-badge[data-level="b2"] { color: var(--cefr-b2); }
+.cefr-badge[data-level="c1"] { color: var(--cefr-c1); }
+.cefr-badge[data-level="c2"] { color: var(--cefr-c2); }
+
+/* ---- Reduced motion guard ---- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
