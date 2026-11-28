@@ -422,6 +422,14 @@
     justify-content: space-between;
     font-size: 11px;
     color: var(--driftwood);
+    
+  }
+
+  .footer-mark {
+    color: var(--terracotta);
+    font-weight: 600;
+    text-decoration: none;
+    min-width: 100px;
   }
   
   @media (min-width: 640px) {
