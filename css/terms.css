@@ -1,0 +1,219 @@
+/* ==========================================================================
+   DARWIN — TERMS & PRIVACY PAGE
+   Styles specific to terms/index.html.
+   Depends on tokens.css and base.css.
+   ========================================================================== */
+
+/* ==========================================================================
+   APP SHELL
+   ========================================================================== */
+   .app-shell {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+  }
+  
+  /* ==========================================================================
+     HEADER
+     ========================================================================== */
+  .site-header {
+    z-index: 20;
+    background-color: rgba(243, 232, 210, 0.95);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border-bottom: 1px solid var(--sand-border);
+  }
+  
+  .header-inner {
+    max-width: var(--max-reading);
+    margin: 0 auto;
+    padding: 0.875rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .header-inner { padding: 0.875rem 2rem; }
+  }
+  
+  .header-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .header-brand-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--terracotta);
+    flex-shrink: 0;
+  }
+  
+  .header-brand-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--driftwood);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .header-back-link {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--terracotta);
+    text-decoration: none;
+    transition: opacity 160ms ease;
+  }
+  
+  .header-back-link:hover {
+    opacity: 0.7;
+  }
+  
+  /* ==========================================================================
+     CONTENT AREA
+     ========================================================================== */
+  .terms-content {
+    max-width: var(--max-reading);
+    margin: 0 auto;
+    padding: 3rem 1.25rem;
+  }
+  
+  @media (min-width: 640px) {
+    .terms-content { padding: 4rem 2rem; }
+  }
+  
+  /* ==========================================================================
+     HEADER (Inside the document)
+     ========================================================================== */
+  .terms-header {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(214, 196, 163, 0.7);
+  }
+  
+  .terms-kicker {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--terracotta);
+    margin-bottom: 0.5rem;
+  }
+  
+  .terms-title {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--umber);
+    font-variation-settings: 'SOFT' 65;
+  }
+  
+  @media (min-width: 640px) {
+    .terms-title { font-size: 2.5rem; }
+  }
+  
+  .terms-date {
+    margin-top: 0.75rem;
+    font-size: 0.8rem;
+    color: var(--driftwood);
+    font-style: italic;
+  }
+  
+  /* ==========================================================================
+     BODY TEXT
+     ========================================================================== */
+  .terms-body {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: var(--umber);
+  }
+  
+  .terms-body h2 {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--umber);
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    font-variation-settings: 'SOFT' 60;
+  }
+  
+  .terms-body h2:first-child {
+    margin-top: 0;
+  }
+  
+  .terms-body p {
+    margin-bottom: 1rem;
+    color: var(--driftwood);
+  }
+  
+  .terms-body strong {
+    color: var(--umber);
+    font-weight: 600;
+  }
+  
+  .terms-body ul {
+    margin-bottom: 1.25rem;
+    padding-left: 1.25rem;
+  }
+  
+  .terms-body li {
+    margin-bottom: 0.5rem;
+    color: var(--driftwood);
+  }
+  
+  .terms-body code {
+    background-color: var(--wheat);
+    padding: 0.15rem 0.35rem;
+    border-radius: 0.25rem;
+    font-family: monospace;
+    font-size: 0.85em;
+    color: var(--umber);
+  }
+  
+  /* ==========================================================================
+     FOOTER
+     ========================================================================== */
+  .site-footer {
+    z-index: 20;
+    background-color: var(--parchment);
+    border-top: 1px solid var(--sand-border);
+  }
+  
+  .footer-inner {
+    max-width: var(--max-reading);
+    margin: 0 auto;
+    padding: 0.625rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--driftwood);
+  }
+  
+  @media (min-width: 640px) {
+    .footer-inner { padding: 0.625rem 2rem; font-size: 0.75rem; }
+  }
+  
+  .footer-mark {
+    color: var(--terracotta);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  
+  .footer-mark:hover {
+    text-decoration: underline;
+  }
