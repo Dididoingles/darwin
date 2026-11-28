@@ -1,6 +1,6 @@
 # CEFR: A2
-# TITLE_EN: The Man Who Saved the War
-# TITLE_PT: O Homem Que Salvou a Guerra
+# TITLE_EN: The Man Who won the War
+# TITLE_PT: O Homem Que venceu a Guerra
 # SUBJECT: WORLD HISTORY
 # SUBJECT_DETAIL: Alan Turing and the Price of Genius
 # READ_MINUTES: 5
@@ -9,13 +9,13 @@
 
 Alan Turing was a quiet boy with a busy mind. At school, he did not always fit in. Other boys played sports, but Alan liked numbers and science. He asked strange questions and wrote long notes about his ideas. Some people thought he was odd. But Alan did not care. He loved problems the way other people love games. He wanted to know how things worked, and he never stopped asking why .
 
-When the war came in 1939 (nineteen thirty-nine), Alan went to work for the British government. His job was a secret. He had to break a German code machine called Enigma. This machine sent secret messages, and nobody could read them. Alan and his team worked in a small, hot room full of noise. They built a huge machine to test thousands of possible answers at once. It was very hard, but Alan did not give up. His work helped save many lives and may have ended the war sooner. But for many years, nobody knew what he did. His secret stayed a secret .
+When the war came in 19 39, Alan went to work for the British government. His job was a secret. He had to break a German code machine called Enigma. This machine sent secret messages, and nobody could read them. Alan and his team worked in a small, hot room full of noise. They built a huge machine to test thousands of possible answers at once. It was very hard, but Alan did not give up. His work helped save many lives and may have ended the war sooner. But for many years, nobody knew what he did. His secret stayed a secret .
 
-Alan was a hero, but his country did not treat him like one. In 1952 (nineteen fifty-two), the police found out that Alan loved another man. At that time, this was against the law in Britain. Alan was not a criminal. He was not dangerous. He was simply a man who loved someone. But the law did not see this. The police took him to court, and he had to choose: go to prison, or take a special medicine. He chose the medicine, but it made him very sick. His body changed, and he felt lost and afraid .
+Alan was a hero, but his country did not treat him like one. In 19 52, the police found out that Alan loved another man. At that time, this was against the law in Britain. Alan was not a criminal. He was not dangerous. He was simply a man who loved someone. But the law did not see this. The police took him to court, and he had to choose: go to prison, or take a special medicine. He chose the medicine, but it made him very sick. His body changed, and he felt lost and afraid .
 
-Then, in 1954 (nineteen fifty-four), Alan died at just forty-one years old. The world lost one of its greatest minds. Many people believe he did not want to live anymore. For years, his country did not say sorry. His story stayed quiet and sad. But people did not forget him. Scientists and historians kept asking questions. They said, "This man saved us. Why did we hurt him?" Slowly, the truth came out, and people began to see the pain behind the hero .
+Then, in 19 54, Alan died at just forty-one years old. The world lost one of its greatest minds. Many people believe he did not want to live anymore. For years, his country did not say sorry. His story stayed quiet and sad. But people did not forget him. Scientists and historians kept asking questions. They said, "This man saved us. Why did we hurt him?" Slowly, the truth came out, and people began to see the pain behind the hero .
 
-In 2009 (two thousand nine), the British government finally said sorry to Alan Turing. It was too late for him, but not too late for the truth. In 2013 (twenty thirteen), he received a royal pardon. Today, his face is on the fifty-pound note in Britain. He is called a father of computer science. But his story is not only about machines and codes. It is about a man who loved, who thought, and who suffered because the world was not ready for him. His story asks us to be kind to people who are different. It asks us to be fair, even when the law is not. And it asks us to remember that the people who save us are still people, with hearts that can break.
+In 2009 (two thousand nine), the British government finally said sorry to Alan Turing. It was too late for him, but not too late for the truth. In 2013, he received a royal pardon. Today, his face is on the fifty-pound note in Britain. He is called a father of computer science. But his story is not only about machines and codes. It is about a man who loved, who thought, and who suffered because the world was not ready for him. His story asks us to be kind to people who are different. It asks us to be fair, even when the law is not. And it asks us to remember that the people who save us are still people, with hearts that can break.
 
 --- LEXICON ---
 a | /ə/ | determiner | Used before a noun to mean one. | um, uma
