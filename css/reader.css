@@ -71,6 +71,85 @@
     width: 1rem;
     height: 1rem;
   }
+
+  /* ==========================================================================
+   LISTEN TEXT BUTTON
+   Inline companion to the chapter hint. Reads the whole passage aloud.
+   ========================================================================== */
+.listen-text-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-left: 0.5rem;
+    padding: 0.3rem 0.625rem;
+    border-radius: 0.5rem;
+    background-color: transparent;
+    border: 1px solid rgba(214, 196, 163, 0.9);
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--terracotta);
+    cursor: pointer;
+    white-space: nowrap;
+    transition:
+      background-color var(--transition-fast),
+      border-color var(--transition-fast),
+      color var(--transition-fast);
+  }
+  
+  .listen-text-btn:hover {
+    background-color: var(--wheat);
+    border-color: rgba(158, 90, 60, 0.5);
+  }
+  
+  .listen-text-btn:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 2px;
+  }
+  
+  .listen-text-btn svg {
+    width: 0.8rem;
+    height: 0.8rem;
+    flex-shrink: 0;
+  }
+  
+  .listen-text-btn.is-speaking {
+    background-color: var(--terracotta);
+    border-color: var(--terracotta);
+    color: var(--parchment);
+  }
+  
+  .listen-text-label {
+    line-height: 1;
+  }
+  
+  /* Animated bars shown while reading */
+  .listen-text-indicator {
+    display: none;
+    align-items: flex-end;
+    gap: 2px;
+    height: 0.7rem;
+    margin-left: 0.125rem;
+  }
+  
+  .listen-text-btn.is-speaking .listen-text-indicator {
+    display: inline-flex;
+  }
+  
+  .listen-text-indicator span {
+    display: block;
+    width: 2px;
+    height: 100%;
+    background-color: currentColor;
+    border-radius: 9999px;
+    animation: soundWave 0.65s ease-in-out infinite;
+  }
+  
+  .listen-text-indicator span:nth-child(2) { animation-delay: 0.15s; }
+  .listen-text-indicator span:nth-child(3) { animation-delay: 0.3s; }
+  
+  /* The @keyframes soundWave already exists in reader.css for the popover —
+     no need to redeclare it. */
   
   @media (min-width: 640px) {
     .header-inner { padding: 0.875rem 2rem; }
@@ -128,6 +207,35 @@
     border-radius: 0 9999px 9999px 0;
     transition: width 150ms ease-out;
   }
+
+  .shadowing-cta-btn {
+    display: block;
+    width: 100%;
+    margin-top: 2.5rem;
+    padding: 0.9rem 1rem;
+    border-radius: 0.75rem;
+    background-color: var(--terracotta);
+    border: 1px solid var(--terracotta);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--parchment);
+    text-align: center;
+    text-decoration: none;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  }
+  
+  .shadowing-cta-btn[hidden] { display: none; }
+  
+  .shadowing-cta-btn:hover {
+    background-color: var(--umber);
+    border-color: var(--umber);
+  }
+  
+  .shadowing-cta-btn:focus-visible {
+    outline: 2px solid var(--umber);
+    outline-offset: 2px;
+  }
   
   /* ==========================================================================
      READER CONTENT
@@ -140,6 +248,15 @@
   
   @media (min-width: 640px) {
     .reader-content { padding: 3rem 2rem; }
+  }
+
+  @media (max-width: 480px) {
+    .chapter-hint {
+      flex-wrap: wrap;
+    }
+    .listen-text-btn {
+      margin-left: 1.25rem; /* aligns under the text, after the icon */
+    }
   }
   
   /* ==========================================================================
