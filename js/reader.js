@@ -5,13 +5,13 @@
    - Fetches the matching .txt from the catalog
    - Parses headers / body / lexicon
    - Tokenizes body into clickable word spans
-   - Wires popover + progress bar
+   - Wires popover + progress bar + "Ouvir texto" button
    Depends on: catalog data (via fetch), popover.js, speech.js, utils.js
    ========================================================================== */
 
    import { normalizeText } from './utils.js';
    import { Popover } from './popover.js';
-   import { initVoices } from './speech.js';
+   import { initVoices, speak, cancel, isSupported } from './speech.js';
    
    const CATALOG_URL = '../content/catalog.json';
    const STORIES_BASE = '../content/';
@@ -66,6 +66,8 @@
      const parsed = parseStory(rawText);
      applyMetadata(parsed.meta, story);
      renderPassage(passageEl, parsed.body);
+     setupListenTextButton(parsed.body); // ← FIX: pass the actual paragraphs array
+     setupShadowingCta(storyId);   
    
      /* ---- Popover ---- */
      const popover = new Popover({ scrollContainer: scrollEl });
@@ -289,3 +291,74 @@
        </p>
      `;
    }
+   
+   /* ==========================================================================
+      LISTEN TO FULL TEXT
+      Reads the entire passage aloud using the shared speech wrapper.
+      ========================================================================== */
+   function setupListenTextButton(paragraphs) {
+     const btn = document.getElementById('btnListenText');
+     if (!btn) return;
+   
+     // Hide the button if speech synthesis isn't available.
+     if (!isSupported()) {
+       btn.hidden = true;
+       return;
+     }
+   
+     // Build the plain text from the paragraphs (strip extra whitespace).
+     const fullText = paragraphs
+       .map((p) => p.replace(/\s+/g, ' ').trim())
+       .filter(Boolean)
+       .join(' ');
+   
+     if (!fullText) {
+       btn.hidden = true;
+       return;
+     }
+   
+     let speaking = false;
+   
+     const setSpeaking = (on) => {
+       speaking = on;
+       btn.classList.toggle('is-speaking', on);
+       btn.setAttribute('aria-pressed', String(on));
+       const label = btn.querySelector('.listen-text-label');
+       if (label) label.textContent = on ? 'Parar leitura' : 'Ouvir texto';
+     };
+   
+     const stop = () => {
+       if (!speaking) return;
+       cancel();
+       setSpeaking(false);
+     };
+   
+     btn.addEventListener('click', () => {
+       if (speaking) {
+         stop();
+         return;
+       }
+   
+       setSpeaking(true);
+       speak(fullText, {
+         onEnd: () => setSpeaking(false),
+       });
+     });
+   
+     // Stop reading if the user navigates away.
+     window.addEventListener('beforeunload', stop, { once: true });
+   
+     // Stop reading when a single word is spoken via the popover (avoid overlap).
+     document.addEventListener('darwin:word-spoken', stop);
+   }
+
+   /* ==========================================================================
+   SHADOWING CTA
+   Reveals the end-of-text button and points it at the shadowing page.
+   ========================================================================== */
+function setupShadowingCta(storyId) {
+    const link = document.getElementById('btnShadowing');
+    if (!link) return;
+    link.href = `../shadowing/index.html?id=${encodeURIComponent(storyId)}`;
+    link.hidden = false;
+  }
