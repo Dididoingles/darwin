@@ -539,4 +539,5 @@
   .footer-inner .footer-mark {
     color: var(--terracotta);
     font-weight: 600;
+   min-width:100px;
   }
