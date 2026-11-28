@@ -11,7 +11,7 @@
 # READ_MINUTES: 3
 
 --- BODY ---
-In nineteen ninety, the Voyager one spacecraft turned its camera back toward home from billions of miles away. In that distant photograph, Earth appeared as a tiny speck of light suspended in a beam of sunlight.
+In 19 99, the Voyager one spacecraft turned its camera back toward home from billions of miles away. In that distant photograph, Earth appeared as a tiny speck of light suspended in a beam of sunlight.
 
 Astronomer Carl Sagan reflected on that image and delivered an inspiring speech about our place in the universe. He reminded listeners that every king, hero, scientist, and ordinary person who ever lived spent their brief life on that small world.
 
