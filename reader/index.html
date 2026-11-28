@@ -3,6 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <!-- Metatags de Compartilhamento -->
+  <meta property="og:title" content="Darwin reader">
+  <meta property="og:description" content="Vocabulário através da descoberta.">
+  <meta property="og:image" content="https://dididoingles.github.io/darwin/assets/dtag.png">
+  <meta property="og:url" content="https://dididoingles.github.io/darwin/assets/dtag.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Darwin reader">
+  <meta name="twitter:description" content="Vocabulário através da descoberta.">
+  <meta name="twitter:image" content="https://dididoingles.github.io/darwin/assets/dtag.png">
+
+  <!-- Favicon -->
+<link rel="icon" type="image/png" href="https://dididoingles.github.io/darwin/assets/darwinicon.png">
+
+<!-- Ícone do atalho no iPhone/iPad (180×180) -->
+<link rel="apple-touch-icon" sizes="180x180" href="https://dididoingles.github.io/darwin/assets/darwinicon.png">
   <title>Darwin - Leitura</title>
 
   <!-- Google Fonts -->
@@ -22,7 +38,7 @@
     <header class="site-header">
       <div class="header-inner">
         <div class="header-brand">
-            <a class="reader-back" href="../index.html" aria-label="Voltar à biblioteca">
+            <a class="reader-back" href="../" aria-label="Voltar à biblioteca">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="19" y1="12" x2="5" y2="12"></line>
                   <polyline points="12 19 5 12 12 5"></polyline>
@@ -52,11 +68,24 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
             </svg>
             Clique em qualquer palavra para ouvir a pronúncia, ler o significado ou traduzir.
+            <button id="btnListenText" type="button" class="listen-text-btn" aria-label="Ouvir o texto completo">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />
+              </svg>
+              <span class="listen-text-label">Ouvir texto</span>
+              <span id="listenTextIndicator" class="listen-text-indicator" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </span>
+            </button>
           </p>
         </div>
 
         <!-- Passage is filled by JS -->
         <article id="readingPassage" class="reading-passage"></article>
+
+        <a id="btnShadowing" class="shadowing-cta-btn" href="#" hidden>
+          Praticar leitura →
+        </a>
       </div>
     </main>
 
