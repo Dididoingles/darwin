@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <!-- Metatags de Compartilhamento -->
+  <meta property="og:title" content="Darwin reader">
+  <meta property="og:description" content="Vocabulário através da descoberta.">
+  <meta property="og:image" content="https://dididoingles.github.io/darwin/assets/dtag.png">
+  <meta property="og:url" content="https://dididoingles.github.io/darwin/assets/dtag.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Darwin reader">
+  <meta name="twitter:description" content="Vocabulário através da descoberta.">
+  <meta name="twitter:image" content="https://dididoingles.github.io/darwin/assets/dtag.png">
+
+  <!-- Favicon -->
+<link rel="icon" type="image/png" href="https://dididoingles.github.io/darwin/assets/darwinicon.png">
+
+<!-- Ícone do atalho no iPhone/iPad (180×180) -->
+<link rel="apple-touch-icon" sizes="180x180" href="https://dididoingles.github.io/darwin/assets/darwinicon.png">
+  <title>Darwin — Shadowing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50,400..700;1,9..144,50,400..500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/shadowing.css" />
+</head>
+<body>
+
+  <div class="app-shell shadowing-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <a class="reader-back" href="../" aria-label="Voltar à biblioteca">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </a>
+          <span class="header-brand-dot"></span>
+          <span class="header-brand-label">DARWIN &amp; shadowing</span>
+        </div>
+        <div class="header-progress-label">
+          <span id="shadowCounter">—</span>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div id="shadowProgressBar" class="progress-fill"></div>
+      </div>
+    </header>
+
+    <main id="shadowScrollArea" class="shadow-scroll-area" data-scroll>
+      <div class="shadow-content">
+
+        <div class="chapter-header">
+          <div class="chapter-meta" aria-label="Informações do texto"></div>
+          <h1 class="chapter-title"></h1>
+          <p class="chapter-hint">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
+            </svg>
+            Toque em uma palavra para ouvir. Clique em FALAR e leia a frase em voz alta
+          </p>
+        </div>
+
+        <section id="phraseStage" class="phrase-stage" aria-live="polite">
+          <p id="phraseText" class="phrase-text">Carregando…</p>
+        </section>
+
+        <section class="shadow-controls" aria-label="Controles de prática">
+
+          <button id="btnListenPhrase" type="button" class="shadow-btn shadow-btn--primary" aria-pressed="false">
+            <svg class="icon-play" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />
+            </svg>
+            <svg class="icon-stop" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6" y="6" width="12" height="12" rx="1.5" />
+            </svg>
+            <span id="listenLabel">Ouvir modelo</span>
+          </button>
+
+          <label class="shadow-speed" for="speedSelect" aria-label="Velocidade da leitura">
+            <span class="shadow-speed__label">Velocidade</span>
+            <select id="speedSelect" class="shadow-speed__select">
+              <option value="0.5">0.5×</option>
+              <option value="0.65">0.65×</option>
+              <option value="0.75" selected>0.75×</option>
+              <option value="0.9">0.9×</option>
+              <option value="1">1.0×</option>
+            </select>
+          </label>
+
+          <button id="btnSpeak" type="button" class="shadow-btn shadow-btn--record" aria-pressed="false">
+            <svg class="icon-mic" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15a3 3 0 003-3V6a3 3 0 10-6 0v6a3 3 0 003 3z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 11-14 0M12 18v3M8 21h8" />
+            </svg>
+            <svg class="icon-stop" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6" y="6" width="12" height="12" rx="1.5" />
+            </svg>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+            <span id="speakLabel">Falar</span>
+            <span class="record-dot" aria-hidden="true"></span>
+          </button>
+
+          <button id="btnClear" type="button" class="shadow-btn shadow-btn--ghost" hidden>
+            <span>Recomeçar frase</span>
+          </button>
+
+        </section>
+
+                <!-- ============================================================
+             COMPLETION BANNER — hidden by default, revealed when the
+             student finishes the last phrase.
+             ============================================================ -->
+             <section id="completionBanner" class="completion-banner" hidden aria-live="polite">
+                <div class="completion-banner__icon" aria-hidden="true">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="8 12 11 15 16 9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h2 class="completion-banner__title">Você terminou!</h2>
+                <p class="completion-banner__subtitle">
+                  Muito bem — você praticou o texto inteiro em voz alta.
+                </p>
+                <div class="completion-banner__actions">
+                  <a id="btnCompletionHome" class="completion-btn completion-btn--primary" href="../index.html">
+                    Voltar à biblioteca
+                  </a>
+                  <button id="btnCompletionRestart" type="button" class="completion-btn">
+                    Refazer do início
+                  </button>
+                </div>
+              </section>
+
+        <nav class="shadow-nav" aria-label="Navegação entre frases">
+          <button id="btnPrev" type="button" class="shadow-nav-btn">← Frase anterior</button>
+          <button id="btnNext" type="button" class="shadow-nav-btn">Próxima frase →</button>
+        </nav>
+
+        <p id="shadowStatus" class="shadow-status" role="status" aria-live="polite"></p>
+
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Desenvolvido pela professora &bull; @dicarvalho.prof</span>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module">
+    import { initShadowing } from '../js/shadowing.js';
+    initShadowing();
+  </script>
+</body>
+</html>
