@@ -1,4 +1,98 @@
 [
+    {
+      "id": "iara",
+      "level": "B1",
+      "subject": "BRAZILIAN FOLKLORE",
+      "title_en": "Iara, the Siren of the Amazon Rivers",
+      "title_pt": "Iara, a Sereia dos Rios Amazônicos",
+      "summary": "A fearless warrior becomes the Mother of the Waters and enchants fishermen with her hypnotic song.",
+      "read_minutes": 5,
+      "file": "stories/iara.txt",
+      "cover": "https://dididoingles.github.io/darwin/assets/1.webp"
+    },
+    {
+      "id": "voyager",
+      "level": "B1",
+      "subject": "GREAT SCIENTISTS",
+      "title_en": "Pale blue dot",
+      "title_pt": "Pálido ponto azul",
+      "summary": "The written version of sagan's most iconic video: the speech that marked the voyagers' missions forever",
+      "read_minutes": 3,
+      "file": "stories/voyager.txt",
+      "cover": "https://dididoingles.github.io/darwin/assets/3.webp"
+    },
+
+    {
+        "id": "frog",
+        "level": "B1",
+        "subject": "GREAT MYSTERIES",
+        "title_en": "Darwin's frog",
+        "title_pt": "O sapo de Darwin",
+        "summary": "In 18 34, a young man named Charles Darwin was walking through the forests of southern Chile. ",
+        "read_minutes": 6,
+        "file": "stories/frog.txt",
+        "cover": "https://dididoingles.github.io/darwin/assets/2.webp"
+      },
+
+    {
+      "id": "coke",
+      "level": "A2",
+      "subject": "POP CULTURE",
+      "title_en": "Coke and the Red Santa",
+      "title_pt": "A Coca-Cola e o Papai Noel Vermelho",
+      "summary": "A story about branding and the popular imagination.",
+      "read_minutes": 4,
+      "file": "stories/coke.txt",
+      "cover": "https://dididoingles.github.io/darwin/assets/4.webp"
+    },
+    
+    {
+      "id": "dna",
+      "level": "B2",
+      "subject": "GREAT SCIENTISTS",
+      "title_en": "The Woman Behind the Helix",
+      "title_pt": "A Mulher Por Trás da Hélice",
+      "summary": "In the spring of 1952, a young chemist named Rosalind Franklin sat in a cramped laboratory at King's College London, staring at a photograph that would change history.",
+      "read_minutes": 4,
+      "file": "stories/dna.txt",
+      "cover": "https://dididoingles.github.io/darwin/assets/5.webp"
+    },
+    {
+      "id": "turin",
+      "level": "A2",
+      "subject": "GREAT SCIENTISTS",
+      "title_en": "The man who won the war",
+      "title_pt": "O homem que venceu a guerra",
+      "summary": "Alan Turing was a quiet boy with a busy mind. At school, he did not always fit in.",
+      "read_minutes": 3,
+      "file": "stories/turin.txt",
+      "cover": "https://dididoingles.github.io/darwin/assets/6.webp"
+    },
+    {
+        "id": "nike",
+        "level": "B1",
+        "subject": "POP CULTURE",
+        "title_en": "Three Words: a Dark Secret",
+        "title_pt": "Três palavras e um segredo obscuro.",
+        "summary": "Just Do It. These three words are famous all over the world. They belong to Nike, the big sports company.",
+        "read_minutes": 3,
+        "file": "stories/nike.txt",
+        "cover": "https://dididoingles.github.io/darwin/assets/7.webp"
+      },
+
+      {
+        "id": "love",
+        "level": "B2",
+        "subject": "SCIENCE",
+        "title_en": "Why Do We Love the People Who Have Passed",
+        "title_pt": "Por Que Amamos as Pessoas Que Já Morreram.",
+        "summary": "If love were only biology, it would be a transaction. It would bind us to the people who keep us alive, warm, fed, and safe.",
+        "read_minutes": 7,
+        "file": "stories/love.txt",
+        "cover": "https://dididoingles.github.io/darwin/assets/interstellar.webp"
+      },
+
+[
   {
     "id": "dumont",
     "level": "B1",
