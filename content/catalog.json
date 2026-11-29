@@ -78,5 +78,17 @@
         "read_minutes": 3,
         "file": "stories/nike.txt",
         "cover": "https://dididoingles.github.io/darwin/assets/7.webp"
+      },
+
+      {
+        "id": "love",
+        "level": "B2",
+        "subject": "SCIENCE",
+        "title_en": "Why Do We Love the People Who Have Passed",
+        "title_pt": "Por Que Amamos as Pessoas Que Já Morreram.",
+        "summary": "If love were only biology, it would be a transaction. It would bind us to the people who keep us alive, warm, fed, and safe.",
+        "read_minutes": 7,
+        "file": "stories/love.txt",
+        "cover": "https://dididoingles.github.io/darwin/assets/interstellar.webp"
       }
   ]
