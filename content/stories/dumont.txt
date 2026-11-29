@@ -1,0 +1,147 @@
+# CEFR: B1
+# TITLE_EN: Santos Dumont and the Machine That Flew
+# TITLE_PT: Santos Dumont e a Máquina que Voou
+# SUBJECT: WORLD HISTORY
+# SUBJECT_DETAIL: The First Public Flight of the 14-Bis
+# READ_MINUTES: 4
+
+--- BODY ---
+
+Alberto Santos Dumont was a Brazilian inventor who loved the sky. As a young man, he moved to Paris, where he studied machines and engines. He first built balloons and airships that could fly through the air. But he had a bigger dream. He wanted to build a machine that was heavier than air and could take off by itself. Many people said this was impossible.
+
+In 1906, Santos Dumont finished building a strange flying machine. He called it the 14-Bis. It looked like a large box with wings and a small motor at the back. On October 23, he took the machine to a field in Paris called Bagatelle. A large crowd gathered to watch. They did not know if the machine would work or if the inventor would fall.
+
+Santos Dumont climbed into the machine and started the motor. The 14-Bis ran along the ground and then lifted into the air. It flew for about sixty meters at a height of two meters. The crowd cheered. For the first time, a person had flown in a machine that was heavier than air, and many people had seen it happen. The flight lasted only a few seconds, but it changed history.
+
+A few weeks later, Santos Dumont flew again. This time, he traveled a longer distance. The 14-Bis became famous around the world. People called Santos Dumont the father of aviation. He showed that humans could truly fly. His small machine opened the door for all the airplanes that came after it.
+
+--- LEXICON ---
+a | /ə/ | determiner | Used when referring to someone or something for the first time. | um, uma
+about | /əˈbaʊt/ | preposition | Approximately; a little more or less than a number. | cerca de
+after | /ˈæf.tər/ | preposition | Following in time or order. | depois de
+again | /əˈɡen/ | adverb | Another time; once more. | novamente
+air | /eər/ | noun | The invisible mixture of gases that surrounds the earth and fills the sky. | ar
+airplanes | /ˈeə.pleɪnz/ | noun | Vehicles with wings and engines that fly through the air. | aviões
+airships | /ˈeə.ʃɪps/ | noun | Large aircraft that float in the air and are driven by engines. | dirigíveis
+alberto | /ælˈbɜːr.təʊ/ | proper noun | A male given name; here, the first name of Santos Dumont. | Alberto
+along | /əˈlɒŋ/ | preposition | Moving forward on a path or surface. | ao longo de, por
+and | /ænd/ | conjunction | Used to connect words, phrases, or clauses. | e
+around | /əˈraʊnd/ | preposition | In every direction; throughout. | ao redor do, por todo
+as | /æz/ | conjunction | During the time that; when. | quando, enquanto
+at | /æt/ | preposition | Indicating a place, position, or location. | em, a
+aviation | /ˌeɪ.viˈeɪ.ʃən/ | noun | The operation and design of aircraft. | aviação
+back | /bæk/ | noun | The rear part of something; the opposite of front. | parte traseira, fundo
+bagatelle | /ˌbæɡ.əˈtel/ | proper noun | A field in Paris where early flight experiments took place. | Bagatelle
+balloons | /bəˈluːnz/ | noun | Large bags filled with gas that float in the air. | balões
+became | /bɪˈkeɪm/ | verb | Started to be; grew to be. | tornou-se
+bigger | /ˈbɪɡ.ər/ | adjective | Larger in size or importance. | maior
+box | /bɒks/ | noun | A container with flat sides, usually square or rectangular. | caixa
+brazilian | /brəˈzɪl.jən/ | adjective | Relating to Brazil, a country in South America. | brasileiro
+build | /bɪld/ | verb | To make something by putting parts together. | construir
+built | /bɪlt/ | verb | Made something by putting parts together. | construiu
+but | /bʌt/ | conjunction | Used to introduce a contrast or exception. | mas
+by | /baɪ/ | preposition | Indicating the means or method used. | por, através de
+called | /kɔːld/ | verb | Gave a name to someone or something. | chamou, chamado
+came | /keɪm/ | verb | Moved toward or arrived at a place. | veio, vieram
+changed | /tʃeɪndʒd/ | verb | Made something different. | mudou
+cheered | /tʃɪərd/ | verb | Shouted in happiness and excitement. | aplaudiram, vibraram
+chose | /tʃəʊz/ | verb | Picked or selected from options. | escolheu
+climbed | /klaɪmd/ | verb | Got into or onto something. | subiu, entrou
+could | /kʊd/ | verb | Was able to; had the ability to. | podia, conseguia
+crowd | /kraʊd/ | noun | A large group of people in one place. | multidão
+did | /dɪd/ | verb | Past tense of do; used to form questions and negatives. | fez (auxiliar)
+distance | /ˈdɪs.təns/ | noun | The amount of space between two points. | distância
+door | /dɔːr/ | noun | A movable barrier; here used figuratively as an opening to the future. | porta
+dream | /driːm/ | noun | A strong hope or wish for the future. | sonho
+engines | /ˈen.dʒɪnz/ | noun | Machines that produce power to make something move. | motores
+father | /ˈfɑː.ðər/ | noun | A male parent; here used as a title of respect for a founder. | pai
+fell | /fel/ | verb | Dropped down from a higher position. | cair
+few | /fjuː/ | determiner | A small number of. | poucos, algumas
+field | /fiːld/ | noun | An open area of land. | campo
+finished | /ˈfɪn.ɪʃt/ | verb | Completed; brought to an end. | terminou, concluiu
+first | /fɜːst/ | adjective | Coming before all others in time or order. | primeiro
+flew | /fluː/ | verb | Moved through the air using wings or a machine. | voou
+flight | /flaɪt/ | noun | The act of flying through the air. | voo
+flown | /fləʊn/ | verb | Past participle of fly; moved through the air. | voado
+fly | /flaɪ/ | verb | To move through the air. | voar
+flying | /ˈflaɪ.ɪŋ/ | adjective | Able to move through the air. | voador, que voa
+for | /fɔːr/ | preposition | Indicating a length of time or purpose. | por, para
+founded | /ˈfaʊn.dɪd/ | verb | Established or created something. | fundou, criou
+france | /frɑːns/ | proper noun | A country in Europe. | França
+famous | /ˈfeɪ.məs/ | adjective | Known by many people. | famoso
+gathered | /ˈɡæð.ərd/ | verb | Came together in one place. | reuniram-se
+had | /hæd/ | verb | Past tense of have; possessed or experienced. | tinha, teve
+happen | /ˈhæp.ən/ | verb | To take place or occur. | acontecer
+he | /hiː/ | pronoun | Used to refer to a male person previously mentioned. | ele
+heavier | /ˈhev.i.ər/ | adjective | Weighing more than something else. | mais pesado
+height | /haɪt/ | noun | The measurement from bottom to top. | altura
+history | /ˈhɪs.tər.i/ | noun | The study of past events; the past itself. | história
+his | /hɪz/ | determiner | Belonging to or associated with a male person. | seu, dele
+humans | /ˈhjuː.mənz/ | noun | People; human beings. | humanos
+if | /ɪf/ | conjunction | Introducing a condition or possibility. | se
+impossible | /ɪmˈpɒs.ə.bəl/ | adjective | Not able to happen or be done. | impossível
+in | /ɪn/ | preposition | Inside a place, area, or period. | em, dentro de
+inventor | /ɪnˈven.tər/ | noun | A person who creates new things. | inventor
+it | /ɪt/ | pronoun | Used to refer to a thing previously mentioned. | ele, ela (para coisas)
+knew | /njuː/ | verb | Past tense of know; had information or awareness. | sabia
+lasted | /ˈlɑː.stɪd/ | verb | Continued for a period of time. | durou
+later | /ˈleɪ.tər/ | adverb | After a period of time. | mais tarde, depois
+lifted | /ˈlɪf.tɪd/ | verb | Moved upward into the air. | levantou, subiu
+like | /laɪk/ | preposition | Similar to; having the same appearance as. | como
+longer | /ˈlɒŋ.ɡər/ | adjective | Greater in length or duration. | mais longo
+looked | /lʊkt/ | verb | Appeared or seemed a certain way. | parecia
+loved | /lʌvd/ | verb | Had great affection for something. | amava
+machine | /məˈʃiːn/ | noun | A device with moving parts that does work. | máquina
+many | /ˈmen.i/ | determiner | A large number of. | muitos, muitas
+man | /mæn/ | noun | An adult male person. | homem
+men | /men/ | noun | Plural of man; adult male persons. | homens
+meters | /ˈmiː.tərz/ | noun | Units of length in the metric system. | metros
+month | /mʌnθ/ | noun | One of the twelve parts of a year. | mês
+more | /mɔːr/ | adverb | To a greater degree or amount. | mais
+moved | /muːvd/ | verb | Went to live in a different place. | mudou-se
+much | /mʌtʃ/ | determiner | A large amount of. | muito, muita
+my | /maɪ/ | determiner | Belonging to the speaker. | meu, minha
+new | /njuː/ | adjective | Recently made or created. | novo
+not | /nɒt/ | adverb | Used to make a negative statement. | não
+of | /ɒv/ | preposition | Showing a relationship between things. | de
+on | /ɒn/ | preposition | Indicating a date or day. | em
+only | /ˈəʊn.li/ | adverb | Just; no more than. | apenas, só
+opened | /ˈəʊ.pənd/ | verb | Made accessible or available. | abriu
+or | /ɔːr/ | conjunction | Used to connect alternatives. | ou
+paris | /ˈpær.ɪs/ | proper noun | The capital city of France. | Paris
+people | /ˈpiː.pəl/ | noun | Human beings in general or a specific group. | pessoas
+person | /ˈpɜː.sən/ | noun | A single human being. | pessoa
+said | /sed/ | verb | Expressed in words. | disse, disseram
+santos dumont | /ˈsæn.tɒs duːˈmɒnt/ | proper noun | Alberto Santos Dumont, Brazilian aviation pioneer. | Santos Dumont
+seconds | /ˈsek.əndz/ | noun | Short units of time; sixtieths of a minute. | segundos
+showed | /ʃəʊd/ | verb | Demonstrated or proved something. | mostrou
+sky | /skaɪ/ | noun | The space above the earth where clouds and birds are. | céu
+small | /smɔːl/ | adjective | Little in size. | pequeno
+so | /səʊ/ | adverb | To such a great degree. | tão
+strange | /streɪndʒ/ | adjective | Unusual or surprising in appearance. | estranho
+studied | /ˈstʌd.id/ | verb | Learned about a subject. | estudou
+take | /teɪk/ | verb | To move or go upward from a surface. | tirar, levar
+that | /ðæt/ | pronoun | Used to refer to a thing previously mentioned. | que, isso
+the | /ðə/ | determiner | Used before a noun to specify something known. | o, a, os, as
+them | /ðem/ | pronoun | Used to refer to people or things previously mentioned. | eles, elas
+then | /ðen/ | adverb | At that time; next. | então
+there | /ðeər/ | adverb | In or at that place. | lá, aí
+this | /ðɪs/ | determiner | Used to refer to something close or just mentioned. | este, esta, isso
+through | /θruː/ | preposition | Moving from one side to the other. | através de, pelo
+time | /taɪm/ | noun | A particular moment or period. | tempo, vez
+to | /tuː/ | preposition | Showing direction or purpose. | para, a
+took | /tʊk/ | verb | Past tense of take; carried or moved something. | levou, pegou
+truly | /ˈtruː.li/ | adverb | Really; in a genuine way. | verdadeiramente
+two | /tuː/ | determiner | The number 2. | dois, duas
+watched | /wɒtʃt/ | verb | Looked at something for a period of time. | assistiram, observaram
+weeks | /wiːks/ | noun | Periods of seven days. | semanas
+where | /weər/ | adverb | In or to which place. | onde
+which | /wɪtʃ/ | pronoun | Used to refer to a thing previously mentioned. | que, qual
+who | /huː/ | pronoun | Used to refer to a person. | que, quem
+will | /wɪl/ | verb | Used to express future action. | vai, irá
+with | /wɪð/ | preposition | Having or carrying something. | com
+work | /wɜːk/ | verb | To function or operate correctly. | funcionar, trabalhar
+world | /wɜːld/ | noun | The earth and all the people on it. | mundo
+would | /wʊd/ | verb | Used to express a possibility or past intention. | iria, iria
+years | /jɪərz/ | noun | Periods of twelve months. | anos
+young | /jʌŋ/ | adjective | Having lived for only a short time; not old. | jovem
